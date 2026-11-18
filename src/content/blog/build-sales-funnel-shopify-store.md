@@ -202,7 +202,7 @@ The market is loud. Here is the short list of categories that fit each stage, wi
     <tr>
       <td style="padding:14px 16px;background:#fff;font-weight:600;">5. Retention</td>
       <td style="padding:14px 16px;background:#fff;color:#334155;">Trigger personalised email, SMS, loyalty and review flows on quiz-derived attributes.</td>
-      <td style="padding:14px 16px;background:#fff;color:#334155;">Klaviyo, Omnisend, Postscript, Smile.io, Yotpo, Okendo.</td>
+      <td style="padding:14px 16px;background:#fff;color:#334155;">Klaviyo, Omnisend, Postscript, Smile.io, <a href="https://docs.revenuehunt.com/how-to-guides/reward-quiz-completions-with-growave/">Growave</a>, Yotpo, Okendo.</td>
     </tr>
   </tbody>
 </table>
@@ -278,7 +278,7 @@ The first four are easy to set up. The fifth requires patience (90 days) but is 
       "name": "Which Shopify apps do I need to build a sales funnel?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A minimal viable funnel needs five categories of apps: a quiz / intent-capture tool (RevenueHunt), an ESP with custom properties (Klaviyo or Omnisend), a post-purchase upsell tool (ReConvert, AfterSell, or Shopify's native post-purchase page), a reviews / social-proof tool (Okendo, Junip, Yotpo), and a loyalty tool (Smile, LoyaltyLion) if retention is your priority goal. Most stores can launch the first four within a week."
+        "text": "A minimal viable funnel needs five categories of apps: a quiz / intent-capture tool (RevenueHunt), an ESP with custom properties (Klaviyo or Omnisend), a post-purchase upsell tool (ReConvert, AfterSell, or Shopify's native post-purchase page), a reviews / social-proof tool (Okendo, Junip, Yotpo), and a loyalty tool (Smile, Growave, LoyaltyLion) if retention is your priority goal. Most stores can launch the first four within a week."
       }
     },
     {
@@ -327,7 +327,7 @@ The ecommerce funnel owns the conversion event on the funnel itself (no sales ca
 
 ### Which Shopify apps do I need to build a sales funnel?
 
-A minimal viable funnel needs five categories of apps: a quiz / intent-capture tool, an ESP with custom properties (Klaviyo or Omnisend), a post-purchase upsell tool (ReConvert, AfterSell, or Shopify's native post-purchase page), a reviews / social-proof tool (Okendo, Junip, Yotpo), and a loyalty tool (Smile, LoyaltyLion) if retention is your priority goal. Most stores can launch the first four within a week.
+A minimal viable funnel needs five categories of apps: a quiz / intent-capture tool, an ESP with custom properties (Klaviyo or Omnisend), a post-purchase upsell tool (ReConvert, AfterSell, or Shopify's native post-purchase page), a reviews / social-proof tool (Okendo, Junip, Yotpo), and a loyalty tool (Smile, [Growave](https://docs.revenuehunt.com/how-to-guides/reward-quiz-completions-with-growave/), LoyaltyLion) if retention is your priority goal. Most stores can launch the first four within a week.
 
 ### How long does it take to build an ecommerce sales funnel?
 

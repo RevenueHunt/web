@@ -41,7 +41,7 @@ For the strategic context (why zero-party data is the structural advantage in 20
 
 **Why it's clever.** Most loyalty programs ask for everything upfront and get nothing. Tiering reframes the data ask as a privilege: the more the customer trusts you, the more they share, the more you reward them.
 
-**Ship it on your store.** Tier 1 collects 2 attributes at signup. Tier 2 (after 3 orders) unlocks early access + 5 more attributes. Tier 3 (after 6 orders or VIP spend) unlocks a stylist conversation + a 10-question profile. The platform doesn't matter (Smile.io, Yotpo Loyalty, LoyaltyLion); the tiered ask does.
+**Ship it on your store.** Tier 1 collects 2 attributes at signup. Tier 2 (after 3 orders) unlocks early access + 5 more attributes. Tier 3 (after 6 orders or VIP spend) unlocks a stylist conversation + a 10-question profile. The platform doesn't matter (Smile.io, [Growave](https://docs.revenuehunt.com/how-to-guides/reward-quiz-completions-with-growave/), Yotpo Loyalty, LoyaltyLion); the tiered ask does.
 
 ## 3. Daily swipe game: turn preference capture into entertainment
 
@@ -170,7 +170,7 @@ Because framing changes what customers volunteer. A quiz called "find your match
 
 ### What is a tiered loyalty profile and how does it differ from a regular loyalty program?
 
-A regular loyalty program asks for everything upfront (email, name, birthday, preferences) and gets none of it. A tiered loyalty program (Sephora Beauty Insider is the canonical example) stages the data ask: Tier 1 collects 2 attributes at signup, Tier 2 unlocks early access plus 5 more attributes, Tier 3 unlocks VIP perks plus a 10-question profile. The customer ramps in deeper as the relationship deepens. Smile.io, Yotpo Loyalty, and LoyaltyLion all support tier structures.
+A regular loyalty program asks for everything upfront (email, name, birthday, preferences) and gets none of it. A tiered loyalty program (Sephora Beauty Insider is the canonical example) stages the data ask: Tier 1 collects 2 attributes at signup, Tier 2 unlocks early access plus 5 more attributes, Tier 3 unlocks VIP perks plus a 10-question profile. The customer ramps in deeper as the relationship deepens. Smile.io, [Growave](https://docs.revenuehunt.com/how-to-guides/reward-quiz-completions-with-growave/), Yotpo Loyalty, and LoyaltyLion all support tier structures.
 
 ### What's a "structured review" and why does it double as zero-party data?
 
@@ -226,7 +226,7 @@ The four cheapest quick wins are clinical reframing (#4), structured reviews (#7
       "name": "What is a tiered loyalty profile and how does it differ from a regular loyalty program?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A regular loyalty program asks for everything upfront and gets none of it. A tiered loyalty program stages the data ask: Tier 1 collects 2 attributes at signup, Tier 2 unlocks early access plus 5 more attributes, Tier 3 unlocks VIP perks plus a 10-question profile. The customer ramps in deeper as the relationship deepens. Smile.io, Yotpo Loyalty, and LoyaltyLion all support tier structures."
+        "text": "A regular loyalty program asks for everything upfront and gets none of it. A tiered loyalty program stages the data ask: Tier 1 collects 2 attributes at signup, Tier 2 unlocks early access plus 5 more attributes, Tier 3 unlocks VIP perks plus a 10-question profile. The customer ramps in deeper as the relationship deepens. Smile.io, Growave, Yotpo Loyalty, and LoyaltyLion all support tier structures."
       }
     },
     {

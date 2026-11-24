@@ -180,6 +180,7 @@ When the catalogue has both one-time SKUs and recurring versions of the same pro
 
 - For the recommendation logic options Shopify subscription quizzes typically use: [product quiz recommendation systems](/product-quiz-recommendation-systems/) (the Voting + Slots system pairs particularly well with subscription routines).
 - For the data layer behind subscription-segment retention: [customer tags in product quizzes](/how-to-use-customer-tags-in-product-quizzes-to-maximize-sales/) and [Klaviyo zero-party data](/klaviyo-zero-party-data/).
+- Why a recommended set beats a discount for basket size: [how to raise AOV without a single discount code](/raise-aov-without-discounts/).
 - For a real worked example of evolving-formula subscriptions: [Skinology case study](/skinology-case-study/).
 - For the full strategy this fits into: [build a sales funnel on a Shopify store](/build-sales-funnel-shopify-store/).
 - For the broader retention picture (subscription is strategy #4 of 10): [the retention pillar](/customer-retention-ecommerce-guide/).

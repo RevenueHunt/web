@@ -2,13 +2,13 @@
 title: "Data Processing Agreement (Shopify)"
 description: "GDPR Data Processing Agreement for the RevenueHunt Shopify app, operated by Durian Capital Inc., including our subprocessor list, technical and organizational security measures, and the Standard Contractual Clauses for international data transfers."
 pubDate: 2026-01-18T00:00:00Z
-updatedDate: 2026-10-29T00:00:00Z
+updatedDate: 2026-11-26T00:00:00Z
 legacySlug: "dpa-shopify"
 featuredImage: null
 draft: false
 ---
 
-Last updated: October 29, 2026.
+Last updated: November 26, 2026.
 
 Download a copy: [PDF](/legal/RevenueHunt-Data-Processing-Agreement-Shopify.pdf).
 
@@ -244,6 +244,7 @@ The following categories of Personal Data may be Processed:
 | **Location Data** | Country, region, city (derived from IP address) |
 | **Marketing Data** | UTM parameters, referral source, landing page |
 | **Consent Records** | Marketing consent status, consent timestamps |
+| **Support and Assistant Data** | Messages the Customer's users exchange with the in-app AI assistant and with our support team, and files they upload |
 
 ### C. Special Categories of Personal Data
 
@@ -259,6 +260,7 @@ Customer Personal Data is Processed for the following purposes:
 - Syncing Customer Personal Data to Customer's integrated third-party services (e.g., email marketing platforms, CRM systems)
 - Analytics and reporting on quiz performance
 - Technical support and service improvement
+- Operating the in-app AI assistant at the Customer's request
 - Compliance with legal obligations
 
 ### E. Duration of Processing
@@ -309,8 +311,8 @@ RevenueHunt implements the following technical and organizational measures to pr
 
 | Measure | Description |
 |---------|-------------|
-| **Cloud Hosting** | Services hosted on Amazon Web Services (AWS) |
-| **Data Center Security** | AWS data centers with physical security controls |
+| **Cloud Hosting** | Core services and databases hosted on Amazon Web Services (AWS); the in-app AI assistant and our support tools hosted on Hetzner |
+| **Data Center Security** | AWS and Hetzner data centers with physical security controls |
 | **Redundancy** | Geographic redundancy and backup systems |
 | **Monitoring** | Continuous monitoring of infrastructure and services |
 
@@ -350,9 +352,22 @@ RevenueHunt engages the following Sub-processors to Process Customer Personal Da
 
 | Sub-processor | Purpose | Location |
 |---------------|---------|----------|
-| Amazon Web Services (AWS) | Cloud hosting and infrastructure | United States |
+| Amazon Web Services (AWS) | Cloud hosting, databases, file storage, and transactional email (Amazon SES) | United States (US East, Ohio) |
+| Hetzner | Hosting of the in-app AI assistant and of our support tools | United States |
+| Cloudflare | Network proxy, CDN, DNS, and security for our web services, including the quiz pages shoppers load | Global network |
+| Google Workspace | Support email correspondence with the Customer | United States |
 
-### B. Integration Sub-processors
+### B. AI Sub-processors
+
+The in-app AI assistant and related features (conversation summaries, translations, safety checks) send the Customer's messages, and the quiz data the assistant reads on the Customer's request, to the following providers:
+
+| Sub-processor | Purpose | Location |
+|---------------|---------|----------|
+| OpenRouter | Routing of requests to AI model providers | United States |
+| Google (Gemini) | AI model provider, reached through OpenRouter and directly for search embeddings | United States |
+| OpenAI | AI model provider, reached through OpenRouter | United States |
+
+### C. Integration Sub-processors
 
 The following Sub-processors may Process Customer Personal Data when the Customer enables the respective integration:
 
@@ -360,29 +375,31 @@ The following Sub-processors may Process Customer Personal Data when the Custome
 |---------------|---------|----------|------------------|
 | Klaviyo | Email marketing integration | United States | Yes |
 | Omnisend | Email marketing integration | United States | Yes |
+| Mailchimp | Email marketing integration | United States | Yes |
+| ActiveCampaign | Email marketing integration (legacy app version) | United States | Yes |
 | HubSpot | CRM integration | United States | Yes |
 | Zapier | Workflow automation | United States | Yes |
-| Recharge | Subscription management | United States | Yes |
-| Shopify | E-commerce platform | United States/Canada | Yes |
 
-### C. Analytics and Monitoring Sub-processors
+### D. Support, Monitoring and Error Tracking Sub-processors
 
 | Sub-processor | Purpose | Location |
 |---------------|---------|----------|
+| Discord | Internal routing of the Customer's support conversations, including assistant chat transcripts and files the Customer uploads | United States |
 | Sentry | Error monitoring and performance | United States |
-| Google Analytics | Analytics (when enabled by Customer) | United States |
+| New Relic | Application performance monitoring and logs | United States |
 
-### D. Customer-Configured Sub-processors
+### E. Customer-Configured Recipients
 
-Customers may configure additional integrations that transmit Customer Personal Data to third-party services, including:
+Customers may configure the Services to transmit Customer Personal Data to services they control, including:
 
-- Meta (Facebook Pixel)
-- TikTok (TikTok Pixel)
+- The Customer's own Shopify store (customer records, marketing consent, tags, order tags, and Shopify Flow events)
+- The Customer's own analytics and advertising tags: Google Analytics, Meta (Facebook Pixel), and TikTok (TikTok Pixel)
 - Custom webhook endpoints
+- The Customer's own email (SMTP) server for response notifications
 
-The Customer is responsible for ensuring appropriate data processing agreements are in place with any Customer-configured Sub-processors.
+The Customer is responsible for ensuring appropriate data processing agreements are in place with any Customer-configured recipients.
 
-### E. Sub-processor Updates
+### F. Sub-processor Updates
 
 The authoritative list of Sub-processors is maintained in this Annex 3. RevenueHunt shall update this DPA when Sub-processors are added or removed, in accordance with Section 6.4 of this DPA.
 

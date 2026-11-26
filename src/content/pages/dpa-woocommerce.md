@@ -2,13 +2,13 @@
 title: "Data Processing Agreement (WooCommerce)"
 description: "GDPR Data Processing Agreement for the RevenueHunt WordPress and WooCommerce plugins, operated by Dairy Capital Limited (UK), including our subprocessor list, technical and organizational security measures, and the Standard Contractual Clauses for international data transfers."
 pubDate: 2026-09-10T00:00:00Z
-updatedDate: 2026-10-29T00:00:00Z
+updatedDate: 2026-11-26T00:00:00Z
 legacySlug: "dpa-woocommerce"
 featuredImage: null
 draft: false
 ---
 
-Last updated: October 29, 2026.
+Last updated: November 26, 2026.
 
 Download a copy: [PDF](/legal/RevenueHunt-Data-Processing-Agreement-WooCommerce.pdf).
 
@@ -353,7 +353,10 @@ RevenueHunt engages the following Sub-processors to Process Customer Personal Da
 
 | Sub-processor | Purpose | Location |
 |---------------|---------|----------|
-| Amazon Web Services (AWS) | Cloud hosting and infrastructure | United States |
+| Amazon Web Services (AWS) | Cloud hosting, databases, file storage, and transactional email (Amazon SES) | United States (US East, Ohio) |
+| Hetzner | Hosting of our support tools | United States |
+| Cloudflare | Network proxy, CDN, DNS, and security for our web services, including the quiz pages shoppers load | Global network |
+| Google Workspace | Support email correspondence with the Customer | United States |
 
 ### B. Integration Sub-processors
 
@@ -368,22 +371,22 @@ The following Sub-processors may Process Customer Personal Data when the Custome
 | HubSpot | CRM integration | United States | Yes |
 | Zapier | Workflow automation | United States | Yes |
 
-### C. Analytics and Monitoring Sub-processors
+### C. Monitoring and Error Tracking Sub-processors
 
 | Sub-processor | Purpose | Location |
 |---------------|---------|----------|
 | Sentry | Error monitoring and performance | United States |
-| Google Analytics | Analytics (when enabled by Customer) | United States |
+| New Relic | Application performance monitoring and logs | United States |
 
-### D. Customer-Configured Sub-processors
+### D. Customer-Configured Recipients
 
-Customers may configure additional integrations that transmit Customer Personal Data to third-party services, including:
+Customers may configure the Services to transmit Customer Personal Data to services they control, including:
 
-- Meta (Facebook Pixel)
-- TikTok (TikTok Pixel)
+- The Customer's own analytics and advertising tags: Google Analytics and Meta (Facebook Pixel)
 - Custom webhook endpoints
+- The Customer's own email (SMTP) server for response notifications
 
-The Customer is responsible for ensuring appropriate data processing agreements are in place with any Customer-configured Sub-processors.
+The Customer is responsible for ensuring appropriate data processing agreements are in place with any Customer-configured recipients.
 
 ### E. Sub-processor Updates
 

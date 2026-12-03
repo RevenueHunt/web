@@ -51,8 +51,8 @@
     ]
   },
   "I-D": {
-    "src": "/v3/clips/I-D.1b5003ad9e.mp4",
-    "poster": "/v3/clips/I-D.1b5003ad9e.jpg",
+    "src": "/v3/clips/I-D.062bce9dc2.mp4",
+    "poster": "/v3/clips/I-D.062bce9dc2.jpg",
     "length": 8.1,
     "cues": [
       {
@@ -436,18 +436,18 @@
     ]
   },
   "S-SUPPORT": {
-    "src": "/v3/clips/S-SUPPORT.fdd695006c.mp4",
-    "poster": "/v3/clips/S-SUPPORT.fdd695006c.jpg",
-    "length": 10.301,
+    "src": "/v3/clips/S-SUPPORT.114157f576.mp4",
+    "poster": "/v3/clips/S-SUPPORT.114157f576.jpg",
+    "length": 10.2,
     "cues": [
       {
-        "start": 0.867,
-        "end": 2.892,
+        "start": 1.655,
+        "end": 3.68,
         "text": "It answers where's my order,"
       },
       {
-        "start": 5.688,
-        "end": 9.413,
+        "start": 5.598,
+        "end": 9.323,
         "text": "and your shipping and returns questions from your own policies."
       }
     ]

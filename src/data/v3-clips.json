@@ -17,9 +17,9 @@
     ]
   },
   "I-B": {
-    "src": "/v3/clips/I-B.57bcf6771d.mp4",
-    "poster": "/v3/clips/I-B.57bcf6771d.jpg",
-    "length": 6.3,
+    "src": "/v3/clips/I-B.7c3218c657.mp4",
+    "poster": "/v3/clips/I-B.7c3218c657.jpg",
+    "length": 7.7,
     "cues": [
       {
         "start": 0.3,
@@ -28,8 +28,8 @@
       },
       {
         "start": 3.925,
-        "end": 5.5,
-        "text": "What if it was one?"
+        "end": 6.825,
+        "text": "What if it was just one quiz for every market?"
       }
     ]
   },
@@ -51,9 +51,9 @@
     ]
   },
   "I-D": {
-    "src": "/v3/clips/I-D.a7edafbb48.mp4",
-    "poster": "/v3/clips/I-D.a7edafbb48.jpg",
-    "length": 6.801,
+    "src": "/v3/clips/I-D.1b5003ad9e.mp4",
+    "poster": "/v3/clips/I-D.1b5003ad9e.jpg",
+    "length": 8.1,
     "cues": [
       {
         "start": 0.4,
@@ -62,15 +62,15 @@
       },
       {
         "start": 4.325,
-        "end": 5.975,
-        "text": "Now you can just ask."
+        "end": 7.275,
+        "text": "Now you can just ask Copilot for the look you want."
       }
     ]
   },
   "I-E": {
-    "src": "/v3/clips/I-E.458c4ecd6c.mp4",
-    "poster": "/v3/clips/I-E.458c4ecd6c.jpg",
-    "length": 5.9,
+    "src": "/v3/clips/I-E.1f21a124ab.mp4",
+    "poster": "/v3/clips/I-E.1f21a124ab.jpg",
+    "length": 6.223,
     "cues": [
       {
         "start": 0.452,
@@ -79,8 +79,8 @@
       },
       {
         "start": 3.502,
-        "end": 5.002,
-        "text": "Look at the new one."
+        "end": 5.377,
+        "text": "Take a look at the new quiz."
       }
     ]
   },
@@ -169,9 +169,9 @@
     ]
   },
   "M-C": {
-    "src": "/v3/clips/M-C.56e66e02b7.mp4",
-    "poster": "/v3/clips/M-C.56e66e02b7.jpg",
-    "length": 26.9,
+    "src": "/v3/clips/M-C.707b3ca0a8.mp4",
+    "poster": "/v3/clips/M-C.707b3ca0a8.jpg",
+    "length": 27.301,
     "cues": [
       {
         "start": 0.8,
@@ -185,39 +185,39 @@
       },
       {
         "start": 7.375,
-        "end": 9.175,
-        "text": "Half keep the current one."
+        "end": 9.575,
+        "text": "The other half keep the current one."
       },
       {
-        "start": 9.675,
-        "end": 12.125,
+        "start": 10.075,
+        "end": 12.525,
         "text": "Each shopper keeps the version they got."
       },
       {
-        "start": 12.625,
-        "end": 14.9,
+        "start": 13.025,
+        "end": 15.3,
         "text": "You see the results for both sides."
       },
       {
-        "start": 15.4,
-        "end": 18.75,
+        "start": 15.8,
+        "end": 19.15,
         "text": "Roll it out when it wins. Roll it back when it doesn't."
       },
       {
-        "start": 20.355,
-        "end": 24.23,
+        "start": 20.755,
+        "end": 24.63,
         "text": "And when you add a shopping assistant, a chat that sells on your store,"
       },
       {
-        "start": 24.23,
-        "end": 26.055,
+        "start": 24.63,
+        "end": 26.455,
         "text": "it runs the same test."
       }
     ]
   },
   "M-D": {
-    "src": "/v3/clips/M-D.dd738dbfd7.mp4",
-    "poster": "/v3/clips/M-D.dd738dbfd7.jpg",
+    "src": "/v3/clips/M-D.75e3eebc85.mp4",
+    "poster": "/v3/clips/M-D.75e3eebc85.jpg",
     "length": 24.6,
     "cues": [
       {
@@ -227,32 +227,32 @@
       },
       {
         "start": 5.789,
-        "end": 9.089,
-        "text": "You know Copilot. In the new quiz it has no limits:"
+        "end": 8.964,
+        "text": "The Copilot you know has no limits in the new quiz:"
       },
       {
-        "start": 9.089,
-        "end": 11.189,
+        "start": 8.964,
+        "end": 11.064,
         "text": "it can reshape any part of it."
       },
       {
-        "start": 11.689,
-        "end": 14.964,
+        "start": 11.615,
+        "end": 14.89,
         "text": "Describe the look you want. Watch the preview change."
       },
       {
-        "start": 15.464,
-        "end": 18.214,
+        "start": 15.39,
+        "end": 18.14,
         "text": "Every change is a version you can restore."
       },
       {
-        "start": 18.714,
-        "end": 20.889,
+        "start": 18.64,
+        "end": 20.815,
         "text": "Your own CSS still works,"
       },
       {
-        "start": 20.889,
-        "end": 23.789,
+        "start": 20.815,
+        "end": 23.715,
         "text": "and your developer can edit the quiz directly."
       }
     ]
@@ -402,14 +402,14 @@
     ]
   },
   "S-QUIZCHAT": {
-    "src": "/v3/clips/S-QUIZCHAT.5f68787789.mp4",
-    "poster": "/v3/clips/S-QUIZCHAT.5f68787789.jpg",
+    "src": "/v3/clips/S-QUIZCHAT.92775a29be.mp4",
+    "poster": "/v3/clips/S-QUIZCHAT.92775a29be.jpg",
     "length": 9.3,
     "cues": [
       {
         "start": 0.3,
-        "end": 4.225,
-        "text": "Need help choosing? The assistant runs your quiz inside the chat,"
+        "end": 4.6,
+        "text": "When a shopper needs help choosing, the assistant runs your quiz in the chat,"
       },
       {
         "start": 6.264,

@@ -295,9 +295,9 @@
     ]
   },
   "O-SWITCH": {
-    "src": "/v3/clips/O-SWITCH.16a9e26d71.mp4",
-    "poster": "/v3/clips/O-SWITCH.16a9e26d71.jpg",
-    "length": 15,
+    "src": "/v3/clips/O-SWITCH.d3b8d59d40.mp4",
+    "poster": "/v3/clips/O-SWITCH.d3b8d59d40.jpg",
+    "length": 13.101,
     "cues": [
       {
         "start": 0.4,
@@ -311,13 +311,8 @@
       },
       {
         "start": 8.725,
-        "end": 10.175,
-        "text": "Stuck?"
-      },
-      {
-        "start": 11.375,
-        "end": 14.2,
-        "text": "Ask Copilot. We're right there with it."
+        "end": 12.275,
+        "text": "If you ever get stuck, ask Copilot. We are there with it."
       }
     ]
   },

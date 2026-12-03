@@ -368,18 +368,18 @@
     ]
   },
   "S-LANG": {
-    "src": "/v3/clips/S-LANG.d88a27aef4.mp4",
-    "poster": "/v3/clips/S-LANG.d88a27aef4.jpg",
-    "length": 8.801,
+    "src": "/v3/clips/S-LANG.8b72624926.mp4",
+    "poster": "/v3/clips/S-LANG.8b72624926.jpg",
+    "length": 9.201,
     "cues": [
       {
         "start": 0.3,
-        "end": 3.975,
-        "text": "New: a shopping assistant, a chat that sells on your store."
+        "end": 4.35,
+        "text": "We also added a shopping assistant, a chat that sells on your store."
       },
       {
-        "start": 4.475,
-        "end": 7.975,
+        "start": 4.85,
+        "end": 8.35,
         "text": "A shopper writes in Spanish, it replies in Spanish."
       }
     ]

@@ -131,6 +131,8 @@ const isProd = import.meta.env.PROD && SITE.site_url === "https://revenuehunt.co
         if (!cookie) writeCookie("en");
       })();
     </script>
+    {/* Runs before the attribution cookie and GTM, so both see what this script leaves of the URL. */}
+    <slot name="before-analytics" />
     <!-- Marketing attribution: capture utm / ad-click-ids / referrer (+ GA4 client_id)
          into the `revenuehunt_attribution` cookie that the Shopify app (frontend_v2
          attribution.server.ts) reads on first dashboard load and writes to the shop.
@@ -237,8 +239,6 @@ const isProd = import.meta.env.PROD && SITE.site_url === "https://revenuehunt.co
       <script is:inline type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
     )}
 
-    {/* Runs before GTM, so its page view sees what this script leaves of the URL. */}
-    <slot name="before-analytics" />
     {isProd && (
       <>
         <!-- GA4 (G-62LE891EM2), Google Ads (AW-391009741) and the Meta Pixel are all

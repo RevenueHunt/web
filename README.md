@@ -112,6 +112,20 @@ Cloudflare Pages, single project `revenuehunt-web`:
 
 DNS cutover and WP decommission are tracked in the PRD (Phase 4–5) — not yet executed.
 
+## V3 promo video page
+
+`/v3/` plays a merchant's video of the new admin, stitched in the browser from short clips, with the text that
+goes with it; the link picks both (`/v3/?store=Solace%20Skin&v=I-D,M-D,M-B,S-ASSIST,O`, or `&group=A`…`E`).
+Ids, groups, text and the store name rule: `src/lib/v3-video.ts`. Noindex and out of the sitemap.
+
+- **Clips:** `public/v3/clips/<id>.<hash>.mp4` and a poster each, plus `src/data/v3-clips.json` (lengths,
+  captions), written by the meta repo's `scripts/video/publish-web.mjs <web worktree>`. Commit and push the result.
+- **Range requests:** static assets answer a `Range` request with the whole file, and Safari/iPhone play video only
+  from 206 responses. `run_worker_first: ["/v3/clips/*"]` sends the clips through `src/worker.js`, which answers
+  ranges; check with `curl -s -o /dev/null -D - -H 'Range: bytes=0-1' https://revenuehunt.com/v3/clips/<file>`.
+- **Analytics:** `v3_video_play`, `v3_video_chapter`, `v3_video_complete`, `v3_video_cta_click` through the gtag stub
+  (GTM), with the clip list, never the store name.
+
 ## Folder layout
 
 ```

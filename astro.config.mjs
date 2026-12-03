@@ -345,10 +345,12 @@ export default defineConfig({
         // Keep noindex pages out of the sitemap. Tag/category/author archives
         // are noindex (see BlogArchive.astro), and /message-sent/ is a form
         // confirmation page — listing any of them trips Search Console's
-        // "submitted URL marked noindex" error.
+        // "submitted URL marked noindex" error. /v3/ is the V3 promo video page,
+        // reached from our emails only.
         filter: (page) =>
           !/\/(tag|cat|author)\/[^/]+\//.test(page) &&
           !page.endsWith("/message-sent/") &&
+          !page.endsWith("/v3/") &&
           !page.endsWith("/anti-aging-beauty-brand-quiz-funnel-case-study/"),
         serialize(item) {
           const url = new URL(item.url);

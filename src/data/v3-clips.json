@@ -1,0 +1,460 @@
+{
+  "I-A": {
+    "src": "/v3/clips/I-A.3aa90683da.mp4",
+    "poster": "/v3/clips/I-A.3aa90683da.jpg",
+    "length": 6.401,
+    "cues": [
+      {
+        "start": 0.4,
+        "end": 2.875,
+        "text": "Your quiz already helps shoppers choose."
+      },
+      {
+        "start": 3.375,
+        "end": 5.35,
+        "text": "Now it can chat with them too."
+      }
+    ]
+  },
+  "I-B": {
+    "src": "/v3/clips/I-B.57bcf6771d.mp4",
+    "poster": "/v3/clips/I-B.57bcf6771d.jpg",
+    "length": 6.3,
+    "cues": [
+      {
+        "start": 0.3,
+        "end": 3.425,
+        "text": "Four markets. Four copies of the same quiz."
+      },
+      {
+        "start": 3.925,
+        "end": 5.5,
+        "text": "What if it was one?"
+      }
+    ]
+  },
+  "I-C": {
+    "src": "/v3/clips/I-C.b40af8dd5c.mp4",
+    "poster": "/v3/clips/I-C.b40af8dd5c.jpg",
+    "length": 6.801,
+    "cues": [
+      {
+        "start": 0.4,
+        "end": 3.475,
+        "text": "Hundreds of shoppers take your quiz every month."
+      },
+      {
+        "start": 3.475,
+        "end": 5.95,
+        "text": "Make every change prove itself first."
+      }
+    ]
+  },
+  "I-D": {
+    "src": "/v3/clips/I-D.a7edafbb48.mp4",
+    "poster": "/v3/clips/I-D.a7edafbb48.jpg",
+    "length": 6.801,
+    "cues": [
+      {
+        "start": 0.4,
+        "end": 3.825,
+        "text": "You wrote your own CSS to make the quiz look right."
+      },
+      {
+        "start": 4.325,
+        "end": 5.975,
+        "text": "Now you can just ask."
+      }
+    ]
+  },
+  "I-E": {
+    "src": "/v3/clips/I-E.458c4ecd6c.mp4",
+    "poster": "/v3/clips/I-E.458c4ecd6c.jpg",
+    "length": 5.9,
+    "cues": [
+      {
+        "start": 0.452,
+        "end": 3.002,
+        "text": "Still deciding if a quiz is worth it?"
+      },
+      {
+        "start": 3.502,
+        "end": 5.002,
+        "text": "Look at the new one."
+      }
+    ]
+  },
+  "M-A": {
+    "src": "/v3/clips/M-A.6824aa0895.mp4",
+    "poster": "/v3/clips/M-A.6824aa0895.jpg",
+    "length": 29.601,
+    "cues": [
+      {
+        "start": 0.5,
+        "end": 3.575,
+        "text": "A shopper asks your store for something for dry skin."
+      },
+      {
+        "start": 4.075,
+        "end": 8,
+        "text": "Your new shopping assistant runs your quiz right inside the chat."
+      },
+      {
+        "start": 8,
+        "end": 11.575,
+        "text": "It already knows the skin type, so it asks one question."
+      },
+      {
+        "start": 12.075,
+        "end": 14.35,
+        "text": "One tap."
+      },
+      {
+        "start": 14.85,
+        "end": 17.925,
+        "text": "Then it recommends exactly what your quiz would."
+      },
+      {
+        "start": 17.925,
+        "end": 20.9,
+        "text": "Same questions, same rules, same products."
+      },
+      {
+        "start": 21.4,
+        "end": 25.325,
+        "text": "They add to cart and check out without leaving the conversation."
+      },
+      {
+        "start": 25.986,
+        "end": 28.786,
+        "text": "And you can learn from every conversation."
+      }
+    ]
+  },
+  "M-B": {
+    "src": "/v3/clips/M-B.c8c1f3769e.mp4",
+    "poster": "/v3/clips/M-B.c8c1f3769e.jpg",
+    "length": 24.9,
+    "cues": [
+      {
+        "start": 0.5,
+        "end": 4.8,
+        "text": "Selling in four languages usually means four copies of one quiz."
+      },
+      {
+        "start": 5.3,
+        "end": 8.275,
+        "text": "Change a question, and you change it four times."
+      },
+      {
+        "start": 8.849,
+        "end": 11.849,
+        "text": "The new quiz is one quiz for every market."
+      },
+      {
+        "start": 12.363,
+        "end": 15.388,
+        "text": "Translate it in place, or let Copilot do it."
+      },
+      {
+        "start": 16.348,
+        "end": 19.223,
+        "text": "Swap a product or an image for one market."
+      },
+      {
+        "start": 19.723,
+        "end": 24.098,
+        "text": "Set where it shows, market by market, on one page. One quiz to edit."
+      }
+    ]
+  },
+  "M-C": {
+    "src": "/v3/clips/M-C.56e66e02b7.mp4",
+    "poster": "/v3/clips/M-C.56e66e02b7.jpg",
+    "length": 26.9,
+    "cues": [
+      {
+        "start": 0.8,
+        "end": 3.75,
+        "text": "Changing your quiz is a guess until you test it."
+      },
+      {
+        "start": 4.25,
+        "end": 7.375,
+        "text": "With Rollouts, half your shoppers see the new version."
+      },
+      {
+        "start": 7.375,
+        "end": 9.175,
+        "text": "Half keep the current one."
+      },
+      {
+        "start": 9.675,
+        "end": 12.125,
+        "text": "Each shopper keeps the version they got."
+      },
+      {
+        "start": 12.625,
+        "end": 14.9,
+        "text": "You see the results for both sides."
+      },
+      {
+        "start": 15.4,
+        "end": 18.75,
+        "text": "Roll it out when it wins. Roll it back when it doesn't."
+      },
+      {
+        "start": 20.355,
+        "end": 24.23,
+        "text": "And when you add a shopping assistant, a chat that sells on your store,"
+      },
+      {
+        "start": 24.23,
+        "end": 26.055,
+        "text": "it runs the same test."
+      }
+    ]
+  },
+  "M-D": {
+    "src": "/v3/clips/M-D.dd738dbfd7.mp4",
+    "poster": "/v3/clips/M-D.dd738dbfd7.jpg",
+    "length": 24.6,
+    "cues": [
+      {
+        "start": 1.814,
+        "end": 5.289,
+        "text": "Every classic quiz hits a wall where the settings stop."
+      },
+      {
+        "start": 5.789,
+        "end": 9.089,
+        "text": "You know Copilot. In the new quiz it has no limits:"
+      },
+      {
+        "start": 9.089,
+        "end": 11.189,
+        "text": "it can reshape any part of it."
+      },
+      {
+        "start": 11.689,
+        "end": 14.964,
+        "text": "Describe the look you want. Watch the preview change."
+      },
+      {
+        "start": 15.464,
+        "end": 18.214,
+        "text": "Every change is a version you can restore."
+      },
+      {
+        "start": 18.714,
+        "end": 20.889,
+        "text": "Your own CSS still works,"
+      },
+      {
+        "start": 20.889,
+        "end": 23.789,
+        "text": "and your developer can edit the quiz directly."
+      }
+    ]
+  },
+  "M-E": {
+    "src": "/v3/clips/M-E.c27a6e7b30.mp4",
+    "poster": "/v3/clips/M-E.c27a6e7b30.jpg",
+    "length": 22.9,
+    "cues": [
+      {
+        "start": 0.978,
+        "end": 4.528,
+        "text": "Building a quiz used to mean an afternoon in the builder."
+      },
+      {
+        "start": 5.028,
+        "end": 8.928,
+        "text": "Now you tell Copilot what you sell, and it builds the whole quiz."
+      },
+      {
+        "start": 9.428,
+        "end": 11.753,
+        "text": "It builds the quiz from your products."
+      },
+      {
+        "start": 12.253,
+        "end": 14.203,
+        "text": "Click any step to change it."
+      },
+      {
+        "start": 14.703,
+        "end": 16.403,
+        "text": "Publish,"
+      },
+      {
+        "start": 18.56,
+        "end": 22.01,
+        "text": "and Analytics shows which answers turn into orders."
+      }
+    ]
+  },
+  "O-SWITCH": {
+    "src": "/v3/clips/O-SWITCH.16a9e26d71.mp4",
+    "poster": "/v3/clips/O-SWITCH.16a9e26d71.jpg",
+    "length": 15,
+    "cues": [
+      {
+        "start": 0.4,
+        "end": 3.775,
+        "text": "Copilot rebuilds your classic quiz as a new quiz."
+      },
+      {
+        "start": 4.275,
+        "end": 8.225,
+        "text": "The classic one stays untouched, and you can switch back any time."
+      },
+      {
+        "start": 8.725,
+        "end": 10.175,
+        "text": "Stuck?"
+      },
+      {
+        "start": 11.375,
+        "end": 14.2,
+        "text": "Ask Copilot. We're right there with it."
+      }
+    ]
+  },
+  "S-ANALYTICS": {
+    "src": "/v3/clips/S-ANALYTICS.fa46e43b25.mp4",
+    "poster": "/v3/clips/S-ANALYTICS.fa46e43b25.jpg",
+    "length": 9.5,
+    "cues": [
+      {
+        "start": 0.8,
+        "end": 5.4,
+        "text": "One page shows what your quizzes and your assistant sold, market by market."
+      },
+      {
+        "start": 5.9,
+        "end": 8.7,
+        "text": "And you can learn from every conversation."
+      }
+    ]
+  },
+  "S-ASSIST": {
+    "src": "/v3/clips/S-ASSIST.d03db7e2c2.mp4",
+    "poster": "/v3/clips/S-ASSIST.d03db7e2c2.jpg",
+    "length": 11.9,
+    "cues": [
+      {
+        "start": 1.803,
+        "end": 6.528,
+        "text": "Shoppers ask, and your shopping assistant answers with products from your catalogue."
+      },
+      {
+        "start": 7.028,
+        "end": 8.903,
+        "text": "Day and night."
+      }
+    ]
+  },
+  "S-COPILOT": {
+    "src": "/v3/clips/S-COPILOT.c496ba29dd.mp4",
+    "poster": "/v3/clips/S-COPILOT.c496ba29dd.jpg",
+    "length": 9.4,
+    "cues": [
+      {
+        "start": 1.839,
+        "end": 4.264,
+        "text": "The Copilot you know, without limits."
+      },
+      {
+        "start": 4.764,
+        "end": 8.539,
+        "text": "Ask for any change to your quiz, see it, keep it or undo it."
+      }
+    ]
+  },
+  "S-LANG": {
+    "src": "/v3/clips/S-LANG.d88a27aef4.mp4",
+    "poster": "/v3/clips/S-LANG.d88a27aef4.jpg",
+    "length": 8.801,
+    "cues": [
+      {
+        "start": 0.3,
+        "end": 3.975,
+        "text": "New: a shopping assistant, a chat that sells on your store."
+      },
+      {
+        "start": 4.475,
+        "end": 7.975,
+        "text": "A shopper writes in Spanish, it replies in Spanish."
+      }
+    ]
+  },
+  "S-MARKETS": {
+    "src": "/v3/clips/S-MARKETS.870a2ae2e9.mp4",
+    "poster": "/v3/clips/S-MARKETS.870a2ae2e9.jpg",
+    "length": 7.4,
+    "cues": [
+      {
+        "start": 0.4,
+        "end": 3.1,
+        "text": "One quiz for every market and language."
+      },
+      {
+        "start": 4.127,
+        "end": 6.527,
+        "text": "Translate in place, edit it once."
+      }
+    ]
+  },
+  "S-QUIZCHAT": {
+    "src": "/v3/clips/S-QUIZCHAT.5f68787789.mp4",
+    "poster": "/v3/clips/S-QUIZCHAT.5f68787789.jpg",
+    "length": 9.3,
+    "cues": [
+      {
+        "start": 0.3,
+        "end": 4.225,
+        "text": "Need help choosing? The assistant runs your quiz inside the chat,"
+      },
+      {
+        "start": 6.264,
+        "end": 8.489,
+        "text": "and recommends what your quiz would."
+      }
+    ]
+  },
+  "S-ROLLOUTS": {
+    "src": "/v3/clips/S-ROLLOUTS.bd86b29108.mp4",
+    "poster": "/v3/clips/S-ROLLOUTS.bd86b29108.jpg",
+    "length": 8.801,
+    "cues": [
+      {
+        "start": 0.4,
+        "end": 2.675,
+        "text": "Test a change on half your shoppers"
+      },
+      {
+        "start": 3.778,
+        "end": 5.728,
+        "text": "before everyone sees it."
+      }
+    ]
+  },
+  "S-SUPPORT": {
+    "src": "/v3/clips/S-SUPPORT.fdd695006c.mp4",
+    "poster": "/v3/clips/S-SUPPORT.fdd695006c.jpg",
+    "length": 10.301,
+    "cues": [
+      {
+        "start": 0.867,
+        "end": 2.892,
+        "text": "It answers where's my order,"
+      },
+      {
+        "start": 5.688,
+        "end": 9.413,
+        "text": "and your shipping and returns questions from your own policies."
+      }
+    ]
+  }
+}

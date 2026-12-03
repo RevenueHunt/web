@@ -1,0 +1,184 @@
+---
+// The V3 promo page: a merchant's video, stitched from short clips, and the text that goes with it, both picked
+// by the link the CRM sends (src/lib/v3-video.ts). Shopify merchants only for now. Kept out of search and the
+// sitemap: it is reached from our emails.
+import Base from "../../layouts/Base.astro";
+import { CTA_URL, GROUPS, SECTIONS } from "../../lib/v3-video";
+import "../../styles/v3-player.css";
+
+const all = Object.entries(SECTIONS);
+const intros = all.filter(([, s]) => s.kind === "intro");
+const mains = all.filter(([, s]) => s.kind === "main");
+const shorts = all.filter(([, s]) => s.kind === "short");
+const outro = SECTIONS["O-SWITCH"];
+// Without JavaScript, or before it runs, the page shows group A.
+const shown = new Set(GROUPS.A);
+const btn = "inline-flex items-center justify-center rounded-md px-6 py-3 text-base font-semibold transition";
+---
+
+<Base
+  title="The new admin, made for you - RevenueHunt"
+  description="A short video of the new RevenueHunt admin: quizzes, the shopping assistant and Copilot."
+  noindex={true}
+  chat={false}
+>
+  <section class="bg-[#16161D] text-white">
+    <div class="mx-auto max-w-6xl px-0 pt-12 pb-14 sm:px-6 sm:pt-16">
+      <div class="px-6 sm:px-0">
+        <p class="text-sm font-semibold uppercase tracking-wider text-[#a3abff]">
+          <span data-store-line hidden>Made for <span data-store-name></span> · </span>The new admin
+        </p>
+        <div data-intro="default" hidden>
+          <h1 class="mt-3 max-w-3xl text-4xl font-bold tracking-tight sm:text-5xl">Your new admin is ready</h1>
+          <p class="mt-4 max-w-2xl text-lg text-slate-300">Quizzes, a shopping assistant and the Copilot you know, in one place.</p>
+        </div>
+        {intros.map(([id, s]) => (
+          <div data-intro={id} hidden={id !== "I-A"}>
+            <h1 class="mt-3 max-w-3xl text-4xl font-bold tracking-tight sm:text-5xl">{s.text}</h1>
+            <p class="mt-4 max-w-2xl text-lg text-slate-300">{s.sub}</p>
+          </div>
+        ))}
+      </div>
+
+      <div class="v3-player mt-10" data-state="loading">
+        <div class="stage" data-p="stage">
+          <img class="layer" data-p="poster" alt="" />
+          <video class="layer" playsinline preload="auto"></video>
+          <video class="layer" playsinline preload="auto"></video>
+          <p class="captions" data-p="captions" hidden></p>
+          <header class="intro is-on" data-p="intro">
+            <p class="intro-for" data-p="intro-for"></p>
+            <p class="intro-title" data-p="intro-title"></p>
+          </header>
+          <button class="big-play" data-p="big-play" type="button" disabled>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5Z" /></svg>
+            <span data-p="big-play-label">Loading…</span>
+          </button>
+          <section class="end" data-p="end">
+            <p class="end-for" data-p="end-for"></p>
+            <p class="end-title">Your new admin is ready</p>
+            <p class="end-sub">Questions? Ask Copilot. We're right there with it.</p>
+            <div class="end-actions">
+              <a class="cta" data-p="cta" href={CTA_URL} target="_blank" rel="noopener">Open RevenueHunt in Shopify</a>
+              <button class="ghost" data-p="replay" type="button">Watch again</button>
+            </div>
+          </section>
+        </div>
+        <div class="controls">
+          <div class="bar" data-p="bar" role="slider" tabindex="0" aria-label="Seek" aria-valuemin="0" aria-valuemax="0" aria-valuenow="0">
+            <div class="chapters" data-p="chapters"></div>
+            <div class="bar-tip" data-p="tip" hidden></div>
+          </div>
+          <div class="buttons">
+            <button class="btn" data-p="toggle" type="button" aria-label="Play">
+              <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5Z" /></svg>
+              <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1" /><rect x="14" y="5" width="4" height="14" rx="1" /></svg>
+            </button>
+            <span class="time" data-p="time">0:00 / 0:00</span>
+            <span class="now-chapter" data-p="now-chapter"></span>
+            <button class="btn" data-p="cc" type="button" aria-label="Captions" aria-pressed="true">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8" /><path d="M10.5 10.2a2.2 2.2 0 1 0 0 3.6M17 10.2a2.2 2.2 0 1 0 0 3.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" /></svg>
+            </button>
+            <button class="btn" data-p="mute" type="button" aria-label="Mute" aria-pressed="false">
+              <svg class="i-sound" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" /><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" /></svg>
+              <svg class="i-muted" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" /><path d="m16 9.5 5 5m0-5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" /></svg>
+            </button>
+            <button class="btn" data-p="fullscreen" type="button" aria-label="Full screen">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V5.5A1.5 1.5 0 0 1 5.5 4H9M15 4h3.5A1.5 1.5 0 0 1 20 5.5V9M20 15v3.5a1.5 1.5 0 0 1-1.5 1.5H15M9 20H5.5A1.5 1.5 0 0 1 4 18.5V15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" /></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-white">
+    <div class="mx-auto max-w-5xl px-6 py-16 sm:py-20">
+      <h2 class="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
+        What's new for <span data-store-name>your store</span>
+      </h2>
+      <div class="mt-10 grid gap-6" data-list="main">
+        {mains.map(([id, s]) => (
+          <article data-clip={id} hidden={!shown.has(id)} class="rounded-2xl border border-slate-200 bg-white p-8 shadow-sm">
+            <h3 class="text-2xl font-bold tracking-tight text-slate-900">{s.chapter}</h3>
+            <p class="mt-3 text-lg text-slate-700">{s.text}</p>
+            <ul class="mt-6 space-y-3 text-slate-700">
+              {s.points!.map((point) => (
+                <li class="flex gap-3">
+                  <svg class="mt-1 h-5 w-5 flex-shrink-0 text-emerald-600" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.7 5.3a1 1 0 010 1.4l-7 7a1 1 0 01-1.4 0l-4-4a1 1 0 011.4-1.4l3.3 3.3 6.3-6.3a1 1 0 011.4 0z" clip-rule="evenodd" /></svg>
+                  {point}
+                </li>
+              ))}
+            </ul>
+          </article>
+        ))}
+      </div>
+
+      <h3 data-shorts-title class="mt-14 text-xl font-bold tracking-tight text-slate-900">Also in the new admin</h3>
+      <div class="mt-6 grid gap-4 sm:grid-cols-2" data-list="short">
+        {shorts.map(([id, s]) => (
+          <article data-clip={id} hidden={!shown.has(id)} class="rounded-xl bg-slate-50 p-6">
+            <h4 class="font-semibold text-slate-900">{s.chapter}</h4>
+            <p class="mt-2 text-slate-700">{s.text}</p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-[#16161D]">
+    <div class="mx-auto max-w-3xl px-6 py-20 text-center">
+      <h2 class="text-3xl font-bold tracking-tight text-white sm:text-4xl">Switch when you're ready</h2>
+      <p class="mt-5 text-lg text-slate-300">{outro.text}</p>
+      <div class="mt-10 flex justify-center">
+        <a data-cta href={CTA_URL} target="_blank" rel="noopener" class:list={[btn, "bg-white text-[#16161D] hover:bg-slate-100"]}>
+          Open RevenueHunt in Shopify
+        </a>
+      </div>
+      <p class="mt-6 text-sm text-slate-400">Questions? Ask Copilot. We're right there with it.</p>
+    </div>
+  </section>
+</Base>
+
+<script>
+  import clips from "../../data/v3-clips.json";
+  import { CTA_URL, SECTIONS, cleanStoreName, pickClips } from "../../lib/v3-video";
+  import { startPlayer } from "../../scripts/v3-player.js";
+
+  const params = new URLSearchParams(location.search);
+  const ids = pickClips(params);
+  const store = cleanStoreName(params.get("store"));
+  const kind = (id: string) => SECTIONS[id].kind;
+
+  // GA4 through the GTM container (Base.astro's gtag stub, production only). Totals per video and chapter: the
+  // store name is never sent.
+  const gtag = (window as unknown as { gtag?: (...args: unknown[]) => void }).gtag;
+  const track = (event: string, data: Record<string, unknown>) => gtag?.("event", `v3_video_${event}`, data);
+
+  const intro = ids.find((id) => kind(id) === "intro") ?? "default";
+  for (const el of document.querySelectorAll<HTMLElement>("[data-intro]")) el.hidden = el.dataset.intro !== intro;
+  if (store) {
+    for (const el of document.querySelectorAll("[data-store-name]")) el.textContent = store;
+    document.querySelector<HTMLElement>("[data-store-line]")!.hidden = false;
+    document.title = `The new admin, made for ${store} - RevenueHunt`;
+  }
+  // The text sections of the clips this link plays, in the video's order.
+  for (const list of document.querySelectorAll<HTMLElement>("[data-list]")) {
+    for (const el of list.querySelectorAll<HTMLElement>("[data-clip]")) el.hidden = !ids.includes(el.dataset.clip!);
+    for (const id of ids) {
+      const el = list.querySelector(`[data-clip="${id}"]`);
+      if (el) list.append(el);
+    }
+  }
+  document.querySelector<HTMLElement>("[data-shorts-title]")!.hidden = !ids.some((id) => kind(id) === "short");
+  document.querySelector("[data-cta]")!.addEventListener("click", () => track("cta_click", { video: ids.join(","), where: "page" }));
+
+  const main = ids.find((id) => kind(id) === "main");
+  startPlayer(document.querySelector<HTMLElement>(".v3-player")!, {
+    segs: ids.map((id) => ({ id, chapter: SECTIONS[id].chapter, ...(clips as Record<string, object>)[id] })),
+    store,
+    title: main ? SECTIONS[main].chapter : "Your new admin",
+    cta: CTA_URL,
+    track,
+  });
+</script>

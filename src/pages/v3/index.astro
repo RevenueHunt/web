@@ -8,11 +8,12 @@ import "../../styles/v3-player.css";
 
 const all = Object.entries(SECTIONS);
 const intros = all.filter(([, s]) => s.kind === "intro");
-const mains = all.filter(([, s]) => s.kind === "main");
-const shorts = all.filter(([, s]) => s.kind === "short");
+// The text beside the video: one block per main or short section, shown and ordered like the clips.
+const blocks = all.filter(([, s]) => s.kind === "main" || s.kind === "short");
 const outro = SECTIONS["O-SWITCH"];
-// Without JavaScript, or before it runs, the page shows group A.
+// Without JavaScript, or before it runs, the page shows group A, in its order.
 const shown = new Set(GROUPS.A);
+blocks.sort(([a], [b]) => (GROUPS.A.indexOf(a) + 1 || 99) - (GROUPS.A.indexOf(b) + 1 || 99));
 const btn = "inline-flex items-center justify-center rounded-md px-6 py-3 text-base font-semibold transition";
 ---
 
@@ -22,6 +23,17 @@ const btn = "inline-flex items-center justify-center rounded-md px-6 py-3 text-b
   noindex={true}
   chat={false}
 >
+  {/* The store name stays out of analytics: before GTM's page view, it moves from the URL into this history
+      entry's state (a reload keeps it), and the page title never carries it. */}
+  <script is:inline slot="before-analytics">
+    (function () {
+      var url = new URL(location.href);
+      if (!url.searchParams.has("store")) return;
+      var store = url.searchParams.get("store");
+      url.searchParams.delete("store");
+      history.replaceState({ store: store }, "", url);
+    })();
+  </script>
   <section class="bg-[#16161D] text-white">
     <div class="mx-auto max-w-6xl px-0 pt-12 pb-14 sm:px-6 sm:pt-16">
       <div class="px-6 sm:px-0">
@@ -97,8 +109,8 @@ const btn = "inline-flex items-center justify-center rounded-md px-6 py-3 text-b
       <h2 class="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
         What's new for <span data-store-name>your store</span>
       </h2>
-      <div class="mt-10 grid gap-6" data-list="main">
-        {mains.map(([id, s]) => (
+      <div class="mt-10 grid gap-6" data-list>
+        {blocks.map(([id, s]) => s.kind === "main" ? (
           <article data-clip={id} hidden={!shown.has(id)} class="rounded-2xl border border-slate-200 bg-white p-8 shadow-sm">
             <h3 class="text-2xl font-bold tracking-tight text-slate-900">{s.chapter}</h3>
             <p class="mt-3 text-lg text-slate-700">{s.text}</p>
@@ -111,14 +123,9 @@ const btn = "inline-flex items-center justify-center rounded-md px-6 py-3 text-b
               ))}
             </ul>
           </article>
-        ))}
-      </div>
-
-      <h3 data-shorts-title class="mt-14 text-xl font-bold tracking-tight text-slate-900">Also in the new admin</h3>
-      <div class="mt-6 grid gap-4 sm:grid-cols-2" data-list="short">
-        {shorts.map(([id, s]) => (
-          <article data-clip={id} hidden={!shown.has(id)} class="rounded-xl bg-slate-50 p-6">
-            <h4 class="font-semibold text-slate-900">{s.chapter}</h4>
+        ) : (
+          <article data-clip={id} hidden={!shown.has(id)} class="rounded-xl bg-slate-50 px-8 py-6">
+            <h3 class="font-semibold text-slate-900">{s.chapter}</h3>
             <p class="mt-2 text-slate-700">{s.text}</p>
           </article>
         ))}
@@ -129,7 +136,7 @@ const btn = "inline-flex items-center justify-center rounded-md px-6 py-3 text-b
   <section class="bg-[#16161D]">
     <div class="mx-auto max-w-3xl px-6 py-20 text-center">
       <h2 class="text-3xl font-bold tracking-tight text-white sm:text-4xl">Switch when you're ready</h2>
-      <p class="mt-5 text-lg text-slate-300">{outro.text}</p>
+      <p data-clip="O-SWITCH" class="mt-5 text-lg text-slate-300">{outro.text}</p>
       <div class="mt-10 flex justify-center">
         <a data-cta href={CTA_URL} target="_blank" rel="noopener" class:list={[btn, "bg-white text-[#16161D] hover:bg-slate-100"]}>
           Open RevenueHunt in Shopify
@@ -147,7 +154,7 @@ const btn = "inline-flex items-center justify-center rounded-md px-6 py-3 text-b
 
   const params = new URLSearchParams(location.search);
   const ids = pickClips(params);
-  const store = cleanStoreName(params.get("store"));
+  const store = cleanStoreName(params.get("store") ?? history.state?.store ?? null);
   const kind = (id: string) => SECTIONS[id].kind;
 
   // GA4 through the GTM container (Base.astro's gtag stub, production only). Totals per video and chapter: the
@@ -160,17 +167,14 @@ const btn = "inline-flex items-center justify-center rounded-md px-6 py-3 text-b
   if (store) {
     for (const el of document.querySelectorAll("[data-store-name]")) el.textContent = store;
     document.querySelector<HTMLElement>("[data-store-line]")!.hidden = false;
-    document.title = `The new admin, made for ${store} - RevenueHunt`;
   }
-  // The text sections of the clips this link plays, in the video's order.
-  for (const list of document.querySelectorAll<HTMLElement>("[data-list]")) {
-    for (const el of list.querySelectorAll<HTMLElement>("[data-clip]")) el.hidden = !ids.includes(el.dataset.clip!);
-    for (const id of ids) {
-      const el = list.querySelector(`[data-clip="${id}"]`);
-      if (el) list.append(el);
-    }
+  // The text of the clips this link plays, in the video's order.
+  for (const el of document.querySelectorAll<HTMLElement>("[data-clip]")) el.hidden = !ids.includes(el.dataset.clip!);
+  const list = document.querySelector<HTMLElement>("[data-list]")!;
+  for (const id of ids) {
+    const el = list.querySelector(`[data-clip="${id}"]`);
+    if (el) list.append(el);
   }
-  document.querySelector<HTMLElement>("[data-shorts-title]")!.hidden = !ids.some((id) => kind(id) === "short");
   document.querySelector("[data-cta]")!.addEventListener("click", () => track("cta_click", { video: ids.join(","), where: "page" }));
 
   const main = ids.find((id) => kind(id) === "main");

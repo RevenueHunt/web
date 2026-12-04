@@ -120,7 +120,8 @@ Ids, groups, text and the store name rule: `src/lib/v3-video.ts`. Noindex and ou
 outro of its first main section (`M-B` → `O-B`, else `O-E`): each ends on its own question typed to Copilot.
 
 - **Clips:** `public/v3/clips/<id>.<hash>.mp4` and a poster each, plus `src/data/v3-clips.json` (lengths,
-  captions), written by the meta repo's `scripts/video/publish-web.mjs <web worktree>`. Commit and push the result.
+  captions), written by `node scripts/import-v3-clips.mjs <clips folder>` from the clips the meta repo's promo-video
+  skill renders (its `$VIDEO_OUT`, default `tmp/v3-videos/clips`). Commit and push the result.
 - **Range requests:** static assets answer a `Range` request with the whole file, and Safari/iPhone play video only
   from 206 responses. `run_worker_first: ["/v3/clips/*"]` sends the clips through `src/worker.js`, which answers
   ranges; check with `curl -s -o /dev/null -D - -H 'Range: bytes=0-1' https://revenuehunt.com/v3/clips/<file>`.

@@ -54,13 +54,18 @@ The break-even formula is simple. If your gross margin is *m* and your discount 
 
 Here it is worked out for common margin and discount levels:
 
-| Gross margin | 10% off | 15% off | 20% off | 25% off |
-|---|---|---|---|---|
-| **70%** | +17% | +27% | +40% | +56% |
-| **60%** | +20% | +33% | +50% | +71% |
-| **50%** | +25% | +43% | +67% | +100% |
-| **40%** | +33% | +60% | +100% | +167% |
-| **30%** | +50% | +100% | +200% | +500% |
+<div data-viz="breakeven" class="not-prose my-10 rounded-3xl p-6 sm:p-8" style="background:#f8fafc;border:1px solid #e2e8f0;">
+<p class="text-xs font-semibold uppercase tracking-widest text-slate-500">Extra orders needed to keep gross profit flat</p>
+<p class="mt-2 text-sm text-slate-600">Darker means more extra orders. Outlined: a 20% code at a 50% margin.</p>
+<div class="mt-5 grid grid-cols-5" style="gap:4px;">
+<div class="text-xs font-semibold text-slate-500 self-end pb-1">Gross margin</div><div class="text-center text-xs sm:text-sm font-semibold text-slate-700 pb-1">10% off</div><div class="text-center text-xs sm:text-sm font-semibold text-slate-700 pb-1">15% off</div><div class="text-center text-xs sm:text-sm font-semibold text-slate-700 pb-1">20% off</div><div class="text-center text-xs sm:text-sm font-semibold text-slate-700 pb-1">25% off</div>
+<div class="flex items-center text-sm font-bold text-slate-900">70%</div><div class="rounded-lg py-3 text-center text-sm sm:text-base font-bold" title="70% margin, 10% off: 17% more orders to break even" style="background:#d5eeed;color:#0f172a;">+17%</div><div class="rounded-lg py-3 text-center text-sm sm:text-base font-bold" title="70% margin, 15% off: 27% more orders to break even" style="background:#d5eeed;color:#0f172a;">+27%</div><div class="rounded-lg py-3 text-center text-sm sm:text-base font-bold" title="70% margin, 20% off: 40% more orders to break even" style="background:#9fd6d4;color:#0f172a;">+40%</div><div class="rounded-lg py-3 text-center text-sm sm:text-base font-bold" title="70% margin, 25% off: 56% more orders to break even" style="background:#9fd6d4;color:#0f172a;">+56%</div>
+<div class="flex items-center text-sm font-bold text-slate-900">60%</div><div class="rounded-lg py-3 text-center text-sm sm:text-base font-bold" title="60% margin, 10% off: 20% more orders to break even" style="background:#d5eeed;color:#0f172a;">+20%</div><div class="rounded-lg py-3 text-center text-sm sm:text-base font-bold" title="60% margin, 15% off: 33% more orders to break even" style="background:#9fd6d4;color:#0f172a;">+33%</div><div class="rounded-lg py-3 text-center text-sm sm:text-base font-bold" title="60% margin, 20% off: 50% more orders to break even" style="background:#9fd6d4;color:#0f172a;">+50%</div><div class="rounded-lg py-3 text-center text-sm sm:text-base font-bold" title="60% margin, 25% off: 71% more orders to break even" style="background:#5bb9b6;color:#0f172a;">+71%</div>
+<div class="flex items-center text-sm font-bold text-slate-900">50%</div><div class="rounded-lg py-3 text-center text-sm sm:text-base font-bold" title="50% margin, 10% off: 25% more orders to break even" style="background:#d5eeed;color:#0f172a;">+25%</div><div class="rounded-lg py-3 text-center text-sm sm:text-base font-bold" title="50% margin, 15% off: 43% more orders to break even" style="background:#9fd6d4;color:#0f172a;">+43%</div><div class="rounded-lg py-3 text-center text-sm sm:text-base font-bold" title="50% margin, 20% off: 67% more orders to break even" style="background:#5bb9b6;color:#0f172a;outline:3px solid #16161D;outline-offset:1px;">+67%</div><div class="rounded-lg py-3 text-center text-sm sm:text-base font-bold" title="50% margin, 25% off: 100% more orders to break even" style="background:#0b7a78;color:#fff;">+100%</div>
+<div class="flex items-center text-sm font-bold text-slate-900">40%</div><div class="rounded-lg py-3 text-center text-sm sm:text-base font-bold" title="40% margin, 10% off: 33% more orders to break even" style="background:#9fd6d4;color:#0f172a;">+33%</div><div class="rounded-lg py-3 text-center text-sm sm:text-base font-bold" title="40% margin, 15% off: 60% more orders to break even" style="background:#5bb9b6;color:#0f172a;">+60%</div><div class="rounded-lg py-3 text-center text-sm sm:text-base font-bold" title="40% margin, 20% off: 100% more orders to break even" style="background:#0b7a78;color:#fff;">+100%</div><div class="rounded-lg py-3 text-center text-sm sm:text-base font-bold" title="40% margin, 25% off: 167% more orders to break even" style="background:#0b7a78;color:#fff;">+167%</div>
+<div class="flex items-center text-sm font-bold text-slate-900">30%</div><div class="rounded-lg py-3 text-center text-sm sm:text-base font-bold" title="30% margin, 10% off: 50% more orders to break even" style="background:#9fd6d4;color:#0f172a;">+50%</div><div class="rounded-lg py-3 text-center text-sm sm:text-base font-bold" title="30% margin, 15% off: 100% more orders to break even" style="background:#0b7a78;color:#fff;">+100%</div><div class="rounded-lg py-3 text-center text-sm sm:text-base font-bold" title="30% margin, 20% off: 200% more orders to break even" style="background:#075453;color:#fff;">+200%</div><div class="rounded-lg py-3 text-center text-sm sm:text-base font-bold" title="30% margin, 25% off: 500% more orders to break even" style="background:#075453;color:#fff;">+500%</div>
+</div>
+</div>
 
 <p class="not-prose mt-2 mb-6 text-xs text-slate-500 leading-snug"><span class="font-semibold uppercase tracking-wider text-slate-600">Fig. 01</span> &nbsp;Extra orders needed to keep gross profit unchanged after a discount. Derived from d ÷ (m − d); excludes fulfilment and payment costs, which make the picture worse because they scale with order count.</p>
 
@@ -98,11 +103,22 @@ A caveat before the numbers: these are comparisons *between* quizzes rather than
 
 ### Finding 1: sets earn twice what single products earn
 
-| Recommendation style | Quizzes | Median conversion | Median AOV | Median revenue per completion |
-|---|---|---|---|---|
-| **Bundle / routine** | 818 | 7.1% | $79.96 | **$6.56** |
-| **Single product** | 253 | 4.4% | $66.50 | **$3.20** |
-| Difference | | +61% | +20% | **+105%** |
+<div data-viz="finding1" class="not-prose my-10 rounded-3xl p-6 sm:p-8" style="background:#f8fafc;border:1px solid #e2e8f0;">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div><p class="text-xs font-semibold uppercase tracking-widest text-slate-500">Median conversion <span class="ml-1 rounded-full px-2 py-0.5 text-white" style="background:#0F9E9C;letter-spacing:0;">+61%</span></p><div class="mt-3 space-y-3">
+<div title="Bundle / routine: 7.1%"><p class="text-sm font-semibold text-slate-900">Bundle / routine <span class="font-normal text-slate-500">· 818 quizzes</span></p><div class="mt-1"><div class="flex items-center gap-2"><div style="width:78.0%;height:16px;border-radius:0 4px 4px 0;background:#0F9E9C;"></div><span class="text-sm font-bold text-slate-900">7.1%</span></div></div></div>
+<div title="Single product: 4.4%"><p class="text-sm text-slate-700">Single product <span class="font-normal text-slate-500">· 253 quizzes</span></p><div class="mt-1"><div class="flex items-center gap-2"><div style="width:48.3%;height:16px;border-radius:0 4px 4px 0;background:#0F9E9C;opacity:0.4;"></div><span class="text-sm text-slate-700">4.4%</span></div></div></div>
+</div></div>
+<div><p class="text-xs font-semibold uppercase tracking-widest text-slate-500">Median AOV <span class="ml-1 rounded-full px-2 py-0.5 text-white" style="background:#0F9E9C;letter-spacing:0;">+20%</span></p><div class="mt-3 space-y-3">
+<div title="Bundle / routine: $79.96"><p class="text-sm font-semibold text-slate-900">Bundle / routine <span class="font-normal text-slate-500">· 818 quizzes</span></p><div class="mt-1"><div class="flex items-center gap-2"><div style="width:78.0%;height:16px;border-radius:0 4px 4px 0;background:#0F9E9C;"></div><span class="text-sm font-bold text-slate-900">$79.96</span></div></div></div>
+<div title="Single product: $66.50"><p class="text-sm text-slate-700">Single product <span class="font-normal text-slate-500">· 253 quizzes</span></p><div class="mt-1"><div class="flex items-center gap-2"><div style="width:64.9%;height:16px;border-radius:0 4px 4px 0;background:#0F9E9C;opacity:0.4;"></div><span class="text-sm text-slate-700">$66.50</span></div></div></div>
+</div></div>
+<div><p class="text-xs font-semibold uppercase tracking-widest text-slate-500">Median revenue per completion <span class="ml-1 rounded-full px-2 py-0.5 text-white" style="background:#0F9E9C;letter-spacing:0;">+105%</span></p><div class="mt-3 space-y-3">
+<div title="Bundle / routine: $6.56"><p class="text-sm font-semibold text-slate-900">Bundle / routine <span class="font-normal text-slate-500">· 818 quizzes</span></p><div class="mt-1"><div class="flex items-center gap-2"><div style="width:78.0%;height:16px;border-radius:0 4px 4px 0;background:#0F9E9C;"></div><span class="text-sm font-bold text-slate-900">$6.56</span></div></div></div>
+<div title="Single product: $3.20"><p class="text-sm text-slate-700">Single product <span class="font-normal text-slate-500">· 253 quizzes</span></p><div class="mt-1"><div class="flex items-center gap-2"><div style="width:38.0%;height:16px;border-radius:0 4px 4px 0;background:#0F9E9C;opacity:0.4;"></div><span class="text-sm text-slate-700">$3.20</span></div></div></div>
+</div></div>
+</div>
+</div>
 
 <p class="not-prose mt-2 mb-6 text-xs text-slate-500 leading-snug"><span class="font-semibold uppercase tracking-wider text-slate-600">Fig. 02</span> &nbsp;RevenueHunt quiz data, 180 days to June 2026, medians. Conversion = attributed orders ÷ completed quizzes. Revenue per completion = attributed order value ÷ completed quizzes, in USD.</p>
 
@@ -116,12 +132,22 @@ Because the AOV gain (+20%) and the conversion gain (+61%) multiply, a set recom
 
 The second biggest gap in the data came from a setting that's easy to switch on: letting the shopper add every recommended product to the cart in one click.
 
-| Results page setup | Quizzes | Median conversion | Median revenue per completion |
-|---|---|---|---|
-| Bundle + "add all to cart" | 490 | 8.8% | **$7.93** |
-| Bundle, products added one by one | 328 | 5.6% | $4.31 |
-| Single product + add to cart | 86 | 6.4% | $4.03 |
-| Single product, no add to cart | 167 | 3.6% | **$2.64** |
+<div data-viz="finding2" class="not-prose my-10 rounded-3xl p-6 sm:p-8" style="background:#f8fafc;border:1px solid #e2e8f0;">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-8">
+<div><p class="text-xs font-semibold uppercase tracking-widest text-slate-500">Median conversion</p><div class="mt-3 space-y-3">
+<div title="Bundle + "add all to cart": 8.8%"><p class="text-sm font-semibold text-slate-900">Bundle + "add all to cart" <span class="font-normal text-slate-500">· 490 quizzes</span></p><div class="mt-1"><div class="flex items-center gap-2"><div style="width:78.0%;height:16px;border-radius:0 4px 4px 0;background:#0F9E9C;"></div><span class="text-sm font-bold text-slate-900">8.8%</span></div></div></div>
+<div title="Bundle, products added one by one: 5.6%"><p class="text-sm text-slate-700">Bundle, products added one by one <span class="font-normal text-slate-500">· 328 quizzes</span></p><div class="mt-1"><div class="flex items-center gap-2"><div style="width:49.6%;height:16px;border-radius:0 4px 4px 0;background:#0F9E9C;opacity:0.4;"></div><span class="text-sm text-slate-700">5.6%</span></div></div></div>
+<div title="Single product + add to cart: 6.4%"><p class="text-sm text-slate-700">Single product + add to cart <span class="font-normal text-slate-500">· 86 quizzes</span></p><div class="mt-1"><div class="flex items-center gap-2"><div style="width:56.7%;height:16px;border-radius:0 4px 4px 0;background:#0F9E9C;opacity:0.4;"></div><span class="text-sm text-slate-700">6.4%</span></div></div></div>
+<div title="Single product, no add to cart: 3.6%"><p class="text-sm text-slate-700">Single product, no add to cart <span class="font-normal text-slate-500">· 167 quizzes</span></p><div class="mt-1"><div class="flex items-center gap-2"><div style="width:31.9%;height:16px;border-radius:0 4px 4px 0;background:#0F9E9C;opacity:0.4;"></div><span class="text-sm text-slate-700">3.6%</span></div></div></div>
+</div></div>
+<div><p class="text-xs font-semibold uppercase tracking-widest text-slate-500">Median revenue per completion</p><div class="mt-3 space-y-3">
+<div title="Bundle + "add all to cart": $7.93"><p class="text-sm font-semibold text-slate-900">Bundle + "add all to cart" <span class="font-normal text-slate-500">· 490 quizzes</span></p><div class="mt-1"><div class="flex items-center gap-2"><div style="width:78.0%;height:16px;border-radius:0 4px 4px 0;background:#0F9E9C;"></div><span class="text-sm font-bold text-slate-900">$7.93</span></div></div></div>
+<div title="Bundle, products added one by one: $4.31"><p class="text-sm text-slate-700">Bundle, products added one by one <span class="font-normal text-slate-500">· 328 quizzes</span></p><div class="mt-1"><div class="flex items-center gap-2"><div style="width:42.4%;height:16px;border-radius:0 4px 4px 0;background:#0F9E9C;opacity:0.4;"></div><span class="text-sm text-slate-700">$4.31</span></div></div></div>
+<div title="Single product + add to cart: $4.03"><p class="text-sm text-slate-700">Single product + add to cart <span class="font-normal text-slate-500">· 86 quizzes</span></p><div class="mt-1"><div class="flex items-center gap-2"><div style="width:39.6%;height:16px;border-radius:0 4px 4px 0;background:#0F9E9C;opacity:0.4;"></div><span class="text-sm text-slate-700">$4.03</span></div></div></div>
+<div title="Single product, no add to cart: $2.64"><p class="text-sm text-slate-700">Single product, no add to cart <span class="font-normal text-slate-500">· 167 quizzes</span></p><div class="mt-1"><div class="flex items-center gap-2"><div style="width:26.0%;height:16px;border-radius:0 4px 4px 0;background:#0F9E9C;opacity:0.4;"></div><span class="text-sm text-slate-700">$2.64</span></div></div></div>
+</div></div>
+</div>
+</div>
 
 A bundle the shopper has to assemble item by item makes them repeat the purchase decision five times, and every repeat is a chance to drop something. With one click, the shopper makes a single decision instead of five.
 
@@ -131,13 +157,11 @@ The full stack (a needs-based set plus one-click add) earns **3x** what the weak
 
 Split the 1,082 quizzes into thirds by revenue per completion and compare how they're built:
 
-| Build trait | Bottom third | Middle third | Top third |
-|---|---|---|---|
-| Median revenue per completion | $0.00 | $5.56 | **$19.56** |
-| Recommends a bundle / routine | 69% | 76% | **81%** |
-| Has "add all to cart" | 43% | 55% | **61%** |
-| Uses branching logic | 46% | 47% | 51% |
-| Median number of questions | 6 | 6 | 6 |
+<div data-viz="thirds" class="not-prose my-10 grid grid-cols-1 sm:grid-cols-3 gap-4">
+<div class="rounded-2xl p-5" style="background:#f8fafc;border:1px solid #e2e8f0;"><p class="text-xs font-semibold uppercase tracking-widest text-slate-500">Bottom third</p><p class="mt-2 text-3xl font-bold text-slate-900">$0.00</p><p class="text-xs text-slate-500">median revenue per completion</p><div class="mt-3" title="Recommends a bundle / routine: 69%"><p class="flex justify-between text-xs text-slate-600"><span>Recommends a bundle / routine</span><span class="font-semibold text-slate-900">69%</span></p><div class="mt-1" style="height:8px;border-radius:9999px;background:#e2e8f0;"><div style="width:69%;height:8px;border-radius:9999px;background:#0F9E9C;opacity:0.45;"></div></div></div><div class="mt-3" title="Has "add all to cart": 43%"><p class="flex justify-between text-xs text-slate-600"><span>Has "add all to cart"</span><span class="font-semibold text-slate-900">43%</span></p><div class="mt-1" style="height:8px;border-radius:9999px;background:#e2e8f0;"><div style="width:43%;height:8px;border-radius:9999px;background:#0F9E9C;opacity:0.45;"></div></div></div><div class="mt-3" title="Uses branching logic: 46%"><p class="flex justify-between text-xs text-slate-600"><span>Uses branching logic</span><span class="font-semibold text-slate-900">46%</span></p><div class="mt-1" style="height:8px;border-radius:9999px;background:#e2e8f0;"><div style="width:46%;height:8px;border-radius:9999px;background:#0F9E9C;opacity:0.45;"></div></div></div><p class="mt-4 text-xs text-slate-600"><span class="font-semibold text-slate-900">6 questions</span> (median)</p></div>
+<div class="rounded-2xl p-5" style="background:#f8fafc;border:1px solid #e2e8f0;"><p class="text-xs font-semibold uppercase tracking-widest text-slate-500">Middle third</p><p class="mt-2 text-3xl font-bold text-slate-900">$5.56</p><p class="text-xs text-slate-500">median revenue per completion</p><div class="mt-3" title="Recommends a bundle / routine: 76%"><p class="flex justify-between text-xs text-slate-600"><span>Recommends a bundle / routine</span><span class="font-semibold text-slate-900">76%</span></p><div class="mt-1" style="height:8px;border-radius:9999px;background:#e2e8f0;"><div style="width:76%;height:8px;border-radius:9999px;background:#0F9E9C;opacity:0.45;"></div></div></div><div class="mt-3" title="Has "add all to cart": 55%"><p class="flex justify-between text-xs text-slate-600"><span>Has "add all to cart"</span><span class="font-semibold text-slate-900">55%</span></p><div class="mt-1" style="height:8px;border-radius:9999px;background:#e2e8f0;"><div style="width:55%;height:8px;border-radius:9999px;background:#0F9E9C;opacity:0.45;"></div></div></div><div class="mt-3" title="Uses branching logic: 47%"><p class="flex justify-between text-xs text-slate-600"><span>Uses branching logic</span><span class="font-semibold text-slate-900">47%</span></p><div class="mt-1" style="height:8px;border-radius:9999px;background:#e2e8f0;"><div style="width:47%;height:8px;border-radius:9999px;background:#0F9E9C;opacity:0.45;"></div></div></div><p class="mt-4 text-xs text-slate-600"><span class="font-semibold text-slate-900">6 questions</span> (median)</p></div>
+<div class="rounded-2xl p-5" style="background:#f8fafc;border:2px solid #0F9E9C;"><p class="text-xs font-semibold uppercase tracking-widest text-slate-500">Top third</p><p class="mt-2 text-3xl font-bold text-slate-900">$19.56</p><p class="text-xs text-slate-500">median revenue per completion</p><div class="mt-3" title="Recommends a bundle / routine: 81%"><p class="flex justify-between text-xs text-slate-600"><span>Recommends a bundle / routine</span><span class="font-semibold text-slate-900">81%</span></p><div class="mt-1" style="height:8px;border-radius:9999px;background:#e2e8f0;"><div style="width:81%;height:8px;border-radius:9999px;background:#0F9E9C;"></div></div></div><div class="mt-3" title="Has "add all to cart": 61%"><p class="flex justify-between text-xs text-slate-600"><span>Has "add all to cart"</span><span class="font-semibold text-slate-900">61%</span></p><div class="mt-1" style="height:8px;border-radius:9999px;background:#e2e8f0;"><div style="width:61%;height:8px;border-radius:9999px;background:#0F9E9C;"></div></div></div><div class="mt-3" title="Uses branching logic: 51%"><p class="flex justify-between text-xs text-slate-600"><span>Uses branching logic</span><span class="font-semibold text-slate-900">51%</span></p><div class="mt-1" style="height:8px;border-radius:9999px;background:#e2e8f0;"><div style="width:51%;height:8px;border-radius:9999px;background:#0F9E9C;"></div></div></div><p class="mt-4 text-xs text-slate-600"><span class="font-semibold text-slate-900">6 questions</span> (median)</p></div>
+</div>
 
 Quiz length is identical across all three groups (last row). **The top performers ask the same number of questions and get more out of the answers**, by recommending sets and making them easy to buy.
 
@@ -145,13 +169,24 @@ Quiz length is identical across all three groups (last row). **The top performer
 
 Among bundle recommendations, the number of distinct "slots" (steps in the routine) affects order value:
 
-| Routine steps | Quizzes | Median AOV | Median revenue per completion |
-|---|---|---|---|
-| 1 step | 264 | $79.36 | $5.87 |
-| 2 steps | 126 | $74.38 | $7.91 |
-| **3 steps** | 93 | **$91.37** | **$8.53** |
-| 4–5 steps | 135 | $78.96 | $6.34 |
-| 6+ steps | 200 | $82.62 | $6.84 |
+<div data-viz="finding4" class="not-prose my-10 rounded-3xl p-6 sm:p-8" style="background:#f8fafc;border:1px solid #e2e8f0;">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-8">
+<div><p class="text-xs font-semibold uppercase tracking-widest text-slate-500">Median AOV</p><div class="mt-3 space-y-3">
+<div title="1 step: $79.36"><p class="text-sm text-slate-700">1 step <span class="font-normal text-slate-500">· 264 quizzes</span></p><div class="mt-1"><div class="flex items-center gap-2"><div style="width:67.7%;height:16px;border-radius:0 4px 4px 0;background:#0F9E9C;opacity:0.4;"></div><span class="text-sm text-slate-700">$79.36</span></div></div></div>
+<div title="2 steps: $74.38"><p class="text-sm text-slate-700">2 steps <span class="font-normal text-slate-500">· 126 quizzes</span></p><div class="mt-1"><div class="flex items-center gap-2"><div style="width:63.5%;height:16px;border-radius:0 4px 4px 0;background:#0F9E9C;opacity:0.4;"></div><span class="text-sm text-slate-700">$74.38</span></div></div></div>
+<div title="3 steps: $91.37"><p class="text-sm font-semibold text-slate-900">3 steps <span class="font-normal text-slate-500">· 93 quizzes</span></p><div class="mt-1"><div class="flex items-center gap-2"><div style="width:78.0%;height:16px;border-radius:0 4px 4px 0;background:#0F9E9C;"></div><span class="text-sm font-bold text-slate-900">$91.37</span></div></div></div>
+<div title="4–5 steps: $78.96"><p class="text-sm text-slate-700">4–5 steps <span class="font-normal text-slate-500">· 135 quizzes</span></p><div class="mt-1"><div class="flex items-center gap-2"><div style="width:67.4%;height:16px;border-radius:0 4px 4px 0;background:#0F9E9C;opacity:0.4;"></div><span class="text-sm text-slate-700">$78.96</span></div></div></div>
+<div title="6+ steps: $82.62"><p class="text-sm text-slate-700">6+ steps <span class="font-normal text-slate-500">· 200 quizzes</span></p><div class="mt-1"><div class="flex items-center gap-2"><div style="width:70.5%;height:16px;border-radius:0 4px 4px 0;background:#0F9E9C;opacity:0.4;"></div><span class="text-sm text-slate-700">$82.62</span></div></div></div>
+</div></div>
+<div><p class="text-xs font-semibold uppercase tracking-widest text-slate-500">Median revenue per completion</p><div class="mt-3 space-y-3">
+<div title="1 step: $5.87"><p class="text-sm text-slate-700">1 step <span class="font-normal text-slate-500">· 264 quizzes</span></p><div class="mt-1"><div class="flex items-center gap-2"><div style="width:53.7%;height:16px;border-radius:0 4px 4px 0;background:#0F9E9C;opacity:0.4;"></div><span class="text-sm text-slate-700">$5.87</span></div></div></div>
+<div title="2 steps: $7.91"><p class="text-sm text-slate-700">2 steps <span class="font-normal text-slate-500">· 126 quizzes</span></p><div class="mt-1"><div class="flex items-center gap-2"><div style="width:72.3%;height:16px;border-radius:0 4px 4px 0;background:#0F9E9C;opacity:0.4;"></div><span class="text-sm text-slate-700">$7.91</span></div></div></div>
+<div title="3 steps: $8.53"><p class="text-sm font-semibold text-slate-900">3 steps <span class="font-normal text-slate-500">· 93 quizzes</span></p><div class="mt-1"><div class="flex items-center gap-2"><div style="width:78.0%;height:16px;border-radius:0 4px 4px 0;background:#0F9E9C;"></div><span class="text-sm font-bold text-slate-900">$8.53</span></div></div></div>
+<div title="4–5 steps: $6.34"><p class="text-sm text-slate-700">4–5 steps <span class="font-normal text-slate-500">· 135 quizzes</span></p><div class="mt-1"><div class="flex items-center gap-2"><div style="width:58.0%;height:16px;border-radius:0 4px 4px 0;background:#0F9E9C;opacity:0.4;"></div><span class="text-sm text-slate-700">$6.34</span></div></div></div>
+<div title="6+ steps: $6.84"><p class="text-sm text-slate-700">6+ steps <span class="font-normal text-slate-500">· 200 quizzes</span></p><div class="mt-1"><div class="flex items-center gap-2"><div style="width:62.5%;height:16px;border-radius:0 4px 4px 0;background:#0F9E9C;opacity:0.4;"></div><span class="text-sm text-slate-700">$6.84</span></div></div></div>
+</div></div>
+</div>
+</div>
 
 Three-step routines (cleanser, treatment, protect; or base, booster, maintenance) had the highest median AOV and revenue per completion in the set. Beyond that, returns flatten: a seven-step routine starts to look like a sales pitch rather than advice, and shoppers drop the steps they don't believe in.
 
@@ -160,6 +195,12 @@ This lines up with what we see in the [returns data](/reduce-ecommerce-returns-w
 ## The three AOV levers that don't touch the price
 
 Everything above comes down to three levers. You can use all three without giving up a cent of margin on the base product.
+
+<div data-viz="levers" class="not-prose my-10 grid grid-cols-1 sm:grid-cols-3 gap-4">
+<div class="rounded-2xl p-5" style="background:#f8fafc;border:1px solid #e2e8f0;"><div class="flex items-center gap-3"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#0F9E9C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg><p class="text-base font-bold text-slate-900"><span class="text-slate-400">1.</span> The set</p></div><p class="mt-3 text-sm text-slate-600 leading-snug">Recommend everything the shopper needs to get the result they asked for.</p></div>
+<div class="rounded-2xl p-5" style="background:#f8fafc;border:1px solid #e2e8f0;"><div class="flex items-center gap-3"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#0F9E9C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4V5z"/></svg><p class="text-base font-bold text-slate-900"><span class="text-slate-400">2.</span> The reason</p></div><p class="mt-3 text-sm text-slate-600 leading-snug">One line per product, tied to the shopper's own answer, so it reads as advice.</p></div>
+<div class="rounded-2xl p-5" style="background:#f8fafc;border:1px solid #e2e8f0;"><div class="flex items-center gap-3"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#0F9E9C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 4v5h-5M4 20v-5h5"/><path d="M5 10a7.5 7.5 0 0113.5-2.5L20 9M19 14a7.5 7.5 0 01-13.5 2.5L4 15"/></svg><p class="text-base font-bold text-slate-900"><span class="text-slate-400">3.</span> The repeat</p></div><p class="mt-3 text-sm text-slate-600 leading-snug">Offer the set as a subscription when the products run out.</p></div>
+</div>
 
 ### Lever 1: the set (complete the job)
 
@@ -195,10 +236,14 @@ Discounts can work with your margin when they apply to the extra items rather th
 
 Compare two offers for a shopper who came in for a $40 serum:
 
-| Offer | Shopper pays | You give away | Basket |
-|---|---|---|---|
-| 15% off sitewide | $34 | $6 on a sale you'd probably have made anyway | 1 item |
-| "Complete your routine, save 10%" on a $90 three-step set | $81 | $9 to win $50 of extra products | 3 items |
+<div data-viz="offers" class="not-prose my-10 rounded-3xl p-6 sm:p-8" style="background:#f8fafc;border:1px solid #e2e8f0;">
+<p class="text-xs font-semibold uppercase tracking-widest text-slate-500">Two offers for a shopper who came in for a $40 serum</p>
+<p class="mt-3 flex flex-wrap gap-x-6 gap-y-1 text-sm text-slate-700"><span class="inline-flex items-center gap-2"><span style="display:inline-block;width:12px;height:12px;border-radius:3px;background:#0F9E9C;"></span>Shopper pays</span><span class="inline-flex items-center gap-2"><span style="display:inline-block;width:12px;height:12px;border-radius:3px;background:#4f46e5;"></span>You give away</span></p>
+<div class="mt-6 space-y-6">
+<div title="15% off sitewide: shopper pays $34, you give away $6"><p class="text-sm font-semibold text-slate-900">15% off sitewide</p><div class="mt-2 flex items-center" style="gap:2px;"><div style="width:28.7%;height:22px;border-radius:4px 0 0 4px;background:#0F9E9C;"></div><div style="width:5.1%;height:22px;border-radius:0 4px 4px 0;background:#4f46e5;"></div><span class="ml-2 text-sm font-bold text-slate-900">$34</span></div><p class="mt-2 text-sm text-slate-600">1 item · $6 given away on a sale you'd probably have made anyway</p></div>
+<div title=""Complete your routine, save 10%" on a $90 three-step set: shopper pays $81, you give away $9"><p class="text-sm font-semibold text-slate-900">"Complete your routine, save 10%" on a $90 three-step set</p><div class="mt-2 flex items-center" style="gap:2px;"><div style="width:68.4%;height:22px;border-radius:4px 0 0 4px;background:#0F9E9C;"></div><div style="width:7.6%;height:22px;border-radius:0 4px 4px 0;background:#4f46e5;"></div><span class="ml-2 text-sm font-bold text-slate-900">$81</span></div><p class="mt-2 text-sm text-slate-600">3 items · $9 given away to win $50 of extra products</p></div>
+</div>
+</div>
 
 In the second case you gave away $3 more and gained $47 more revenue: from $34 to $81. Here the discount pays for a bigger basket, which makes it worth running. For placement and setup details, see the [quiz discounts playbook](/product-quiz-discounts/).
 
@@ -214,6 +259,15 @@ Take a store doing 2,000 orders a month at a $60 AOV and a 55% gross margin. Tha
 **Strategy B: route a quarter of orders through a set-recommending quiz** and apply only the conservative within-store AOV lift (+14%), assuming no conversion gain at all.
 - 500 quiz orders at $68.40 instead of $60 = +$4,200 revenue
 - At 55% margin = **+$2,310 gross profit a month**, with no price cut and no extra parcels.
+
+<div data-viz="strategies" class="not-prose my-10 rounded-3xl p-6 sm:p-8" style="background:#f8fafc;border:1px solid #e2e8f0;">
+<p class="text-xs font-semibold uppercase tracking-widest text-slate-500">Monthly gross profit</p>
+<div class="mt-5 space-y-4">
+<div title="Today: $66,000 gross profit"><p class="text-sm text-slate-700">Today</p><div class="mt-1"><div class="flex items-center gap-2"><div style="width:75.4%;height:18px;border-radius:0 4px 4px 0;background:#0F9E9C;opacity:0.4;"></div><span class="text-sm font-semibold text-slate-900">$66,000</span></div></div></div>
+<div title="Strategy A: sitewide 15% code: $57,600 gross profit"><p class="text-sm text-slate-700">Strategy A: sitewide 15% code</p><div class="mt-1"><div class="flex items-center gap-2"><div style="width:65.8%;height:18px;border-radius:0 4px 4px 0;background:#0F9E9C;opacity:0.4;"></div><span class="text-sm font-semibold text-slate-900">$57,600</span></div></div><p class="mt-1 text-xs font-semibold text-slate-600">−$8,400 a month</p></div>
+<div title="Strategy B: set-recommending quiz: $68,310 gross profit"><p class="text-sm font-semibold text-slate-900">Strategy B: set-recommending quiz</p><div class="mt-1"><div class="flex items-center gap-2"><div style="width:78.0%;height:18px;border-radius:0 4px 4px 0;background:#0F9E9C;"></div><span class="text-sm font-bold text-slate-900">$68,310</span></div></div><p class="mt-1 text-xs font-semibold text-slate-600">+$2,310 a month</p></div>
+</div>
+</div>
 
 That's a gap of more than **$10,000 a month in gross profit** between the two, and Strategy B is the conservative case. It ignores the conversion lift, the subscription attach, and the follow-up email revenue that the data above suggests a set recommendation brings. Run your own numbers in the [quiz ROI calculator](/quiz-roi-calculator/).
 

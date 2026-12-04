@@ -4,6 +4,9 @@
 //
 //   /v3/?store=Solace%20Skin&v=I-D,M-D,M-B,S-ASSIST,O    the clips in order (the CRM composes them per store)
 //   /v3/?store=Solace%20Skin&group=B                     a video of the script's Videos table (default A)
+//
+// `O` is the outro of the video's first main section (M-B → O-B), each ending on its own question to Copilot; O-E
+// (the free group's) without a main section. O-SWITCH, the outro without a question, still plays when a link names it.
 
 /** Opens the app in the merchant's Shopify admin (the store they're logged in to). */
 export const CTA_URL = "https://admin.shopify.com/apps/revenuehunt";
@@ -20,6 +23,8 @@ export interface Section {
   /** Main: three points under the paragraph. */
   points?: string[];
 }
+
+const OUTRO = "Copilot rebuilds your classic quiz as a new quiz. The classic one stays untouched, and you can switch back any time.";
 
 export const SECTIONS: Record<string, Section> = {
   "I-A": { kind: "intro", chapter: "Intro", text: "Your quiz can now chat with your shoppers", sub: "Your quiz already helps shoppers choose. In the new admin, a shopping assistant runs it inside a chat on your store." },
@@ -63,26 +68,31 @@ export const SECTIONS: Record<string, Section> = {
   "S-COPILOT": { kind: "short", chapter: "Copilot", text: "The Copilot you know, without limits: ask for any change to your quiz, see it, keep it or undo it." },
   "S-MARKETS": { kind: "short", chapter: "Every market", text: "One quiz for every market and language. Translate it in place and edit it once." },
 
-  "O-SWITCH": { kind: "outro", chapter: "Switch to the new admin", text: "Copilot rebuilds your classic quiz as a new quiz. The classic one stays untouched, and you can switch back any time." },
+  "O-SWITCH": { kind: "outro", chapter: "Switch to the new admin", text: OUTRO },
+  "O-A": { kind: "outro", chapter: "Switch to the new admin", text: OUTRO },
+  "O-B": { kind: "outro", chapter: "Switch to the new admin", text: OUTRO },
+  "O-C": { kind: "outro", chapter: "Switch to the new admin", text: OUTRO },
+  "O-D": { kind: "outro", chapter: "Switch to the new admin", text: OUTRO },
+  "O-E": { kind: "outro", chapter: "Switch to the new admin", text: OUTRO },
 };
 
 /** The script's Videos table. */
 export const GROUPS: Record<string, string[]> = {
-  A: ["I-A", "M-A", "S-SUPPORT", "S-ANALYTICS", "O-SWITCH"],
-  B: ["I-B", "M-B", "S-LANG", "O-SWITCH"],
-  C: ["I-C", "M-C", "S-ASSIST", "O-SWITCH"],
-  D: ["I-D", "M-D", "S-ASSIST", "O-SWITCH"],
-  E: ["I-E", "M-E", "S-ASSIST", "S-QUIZCHAT", "O-SWITCH"],
+  A: ["I-A", "M-A", "S-SUPPORT", "S-ANALYTICS", "O-A"],
+  B: ["I-B", "M-B", "S-LANG", "O-B"],
+  C: ["I-C", "M-C", "S-ASSIST", "O-C"],
+  D: ["I-D", "M-D", "S-ASSIST", "O-D"],
+  E: ["I-E", "M-E", "S-ASSIST", "S-QUIZCHAT", "O-E"],
 };
-
-const ALIAS: Record<string, string> = { O: "O-SWITCH" };
 
 /** The clips a link asks for, in order: known ids only, each once; group A when none are left. */
 export function pickClips(params: URLSearchParams): string[] {
   const asked = params.get("v")
     ? params.get("v")!.split(",").map((id) => id.trim().toUpperCase())
     : GROUPS[(params.get("group") || "").toUpperCase()] || [];
-  const ids = [...new Set(asked.map((id) => ALIAS[id] || id))].filter((id) => SECTIONS[id]);
+  const main = asked.find((id) => SECTIONS[id]?.kind === "main");
+  const outro = main && SECTIONS[`O-${main.slice(2)}`] ? `O-${main.slice(2)}` : "O-E";
+  const ids = [...new Set(asked.map((id) => (id === "O" ? outro : id)))].filter((id) => SECTIONS[id]);
   return ids.length ? ids : GROUPS.A;
 }
 

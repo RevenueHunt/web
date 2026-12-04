@@ -136,7 +136,7 @@ const btn = "inline-flex items-center justify-center rounded-md px-6 py-3 text-b
   <section class="bg-[#16161D]">
     <div class="mx-auto max-w-3xl px-6 py-20 text-center">
       <h2 class="text-3xl font-bold tracking-tight text-white sm:text-4xl">Switch when you're ready</h2>
-      <p data-clip="O-SWITCH" class="mt-5 text-lg text-slate-300">{outro.text}</p>
+      <p data-outro class="mt-5 text-lg text-slate-300">{outro.text}</p>
       <div class="mt-10 flex justify-center">
         <a data-cta href={CTA_URL} target="_blank" rel="noopener" class:list={[btn, "bg-white text-[#16161D] hover:bg-slate-100"]}>
           Open RevenueHunt in Shopify
@@ -170,6 +170,7 @@ const btn = "inline-flex items-center justify-center rounded-md px-6 py-3 text-b
   }
   // The text of the clips this link plays, in the video's order.
   for (const el of document.querySelectorAll<HTMLElement>("[data-clip]")) el.hidden = !ids.includes(el.dataset.clip!);
+  document.querySelector<HTMLElement>("[data-outro]")!.hidden = !ids.some((id) => kind(id) === "outro");
   const list = document.querySelector<HTMLElement>("[data-list]")!;
   for (const id of ids) {
     const el = list.querySelector(`[data-clip="${id}"]`);

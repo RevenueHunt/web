@@ -294,6 +294,116 @@
       }
     ]
   },
+  "O-A": {
+    "src": "/v3/clips/O-A.c8e6c87b8c.mp4",
+    "poster": "/v3/clips/O-A.c8e6c87b8c.jpg",
+    "length": 15.6,
+    "cues": [
+      {
+        "start": 0.4,
+        "end": 3.775,
+        "text": "Copilot rebuilds your classic quiz as a new quiz."
+      },
+      {
+        "start": 4.275,
+        "end": 8.225,
+        "text": "The classic one stays untouched, and you can switch back any time."
+      },
+      {
+        "start": 8.725,
+        "end": 12.275,
+        "text": "If you ever get stuck, ask Copilot. We are there with it."
+      }
+    ]
+  },
+  "O-B": {
+    "src": "/v3/clips/O-B.438e5d1861.mp4",
+    "poster": "/v3/clips/O-B.438e5d1861.jpg",
+    "length": 16.201,
+    "cues": [
+      {
+        "start": 0.4,
+        "end": 3.775,
+        "text": "Copilot rebuilds your classic quiz as a new quiz."
+      },
+      {
+        "start": 4.275,
+        "end": 8.225,
+        "text": "The classic one stays untouched, and you can switch back any time."
+      },
+      {
+        "start": 8.725,
+        "end": 12.275,
+        "text": "If you ever get stuck, ask Copilot. We are there with it."
+      }
+    ]
+  },
+  "O-C": {
+    "src": "/v3/clips/O-C.0936915ecf.mp4",
+    "poster": "/v3/clips/O-C.0936915ecf.jpg",
+    "length": 15.2,
+    "cues": [
+      {
+        "start": 0.4,
+        "end": 3.775,
+        "text": "Copilot rebuilds your classic quiz as a new quiz."
+      },
+      {
+        "start": 4.275,
+        "end": 8.225,
+        "text": "The classic one stays untouched, and you can switch back any time."
+      },
+      {
+        "start": 8.725,
+        "end": 12.275,
+        "text": "If you ever get stuck, ask Copilot. We are there with it."
+      }
+    ]
+  },
+  "O-D": {
+    "src": "/v3/clips/O-D.76820ebc93.mp4",
+    "poster": "/v3/clips/O-D.76820ebc93.jpg",
+    "length": 15.3,
+    "cues": [
+      {
+        "start": 0.4,
+        "end": 3.775,
+        "text": "Copilot rebuilds your classic quiz as a new quiz."
+      },
+      {
+        "start": 4.275,
+        "end": 8.225,
+        "text": "The classic one stays untouched, and you can switch back any time."
+      },
+      {
+        "start": 8.725,
+        "end": 12.275,
+        "text": "If you ever get stuck, ask Copilot. We are there with it."
+      }
+    ]
+  },
+  "O-E": {
+    "src": "/v3/clips/O-E.d17922b444.mp4",
+    "poster": "/v3/clips/O-E.d17922b444.jpg",
+    "length": 15.1,
+    "cues": [
+      {
+        "start": 0.4,
+        "end": 3.775,
+        "text": "Copilot rebuilds your classic quiz as a new quiz."
+      },
+      {
+        "start": 4.275,
+        "end": 8.225,
+        "text": "The classic one stays untouched, and you can switch back any time."
+      },
+      {
+        "start": 8.725,
+        "end": 12.275,
+        "text": "If you ever get stuck, ask Copilot. We are there with it."
+      }
+    ]
+  },
   "O-SWITCH": {
     "src": "/v3/clips/O-SWITCH.d3b8d59d40.mp4",
     "poster": "/v3/clips/O-SWITCH.d3b8d59d40.jpg",

@@ -1,6 +1,6 @@
 // Plays one V3 promo video stitched from short clips as if it were a single file: one bar with a segment per
 // chapter, captions from each clip's cues, the store name over the intro, an end card. Clip files, lengths and
-// cues come from src/data/v3-clips.json (written by the meta repo's scripts/video/publish-web.mjs).
+// cues come from src/data/v3-clips.json (written by scripts/import-v3-clips.mjs).
 // Two <video> elements take turns: the next clip loads in the hidden one and fades in over the last frame of the
 // current one once its first frame is painted, so no black frame shows between clips. Under them, the first clip's
 // poster shows until a frame does (iPhones load no video before a tap).
@@ -26,6 +26,7 @@ export function startPlayer(root, { segs, store, title, cta, track: send }) {
   let cc = true;
   let z = 1;
   const LEAD = 0.15;
+  const CARD = 1.6; // the meta repo's motion layer (scripts/video/remotion/src/Clip.tsx, INTRO)
 
   const track = (event, data = {}) => send(event, { video, at: +now().toFixed(1), ...data });
   const vidOf = (i) => vids.find((v) => v._seg === i);
@@ -180,8 +181,10 @@ export function startPlayer(root, { segs, store, title, cta, track: send }) {
     if ((cue?.text || "") !== captions.textContent) captions.textContent = cue?.text || "";
     captions.hidden = !cue;
 
-    const introEnd = segs[0].id.startsWith("I-") ? segs[0].length - 0.6 : 4.4;
-    intro.classList.toggle("is-on", !started || (!ended && t < introEnd));
+    // An intro clip opens on its own title card (CARD s, its first frame the poster): the store line waits for it.
+    const card = segs[0].id.startsWith("I-") ? CARD : 0;
+    const introEnd = card ? segs[0].length - 0.6 : 4.4;
+    intro.classList.toggle("is-on", started ? !ended && t >= card && t < introEnd : !card);
   }
 
   function tick() {
@@ -259,6 +262,13 @@ export function startPlayer(root, { segs, store, title, cta, track: send }) {
   ctaLink.addEventListener("click", () => track("cta_click", { where: "end_card" }));
 
   $("poster").src = segs[0].poster;
+  // The intro clip's poster is its own title card: the store line is off from the start, without fading out.
+  if (segs[0].id.startsWith("I-")) {
+    intro.style.transition = "none";
+    intro.classList.remove("is-on");
+    void intro.offsetWidth;
+    intro.style.transition = "";
+  }
   $("intro-for").textContent = store ? `Made for ${store}` : "";
   $("intro-title").textContent = title;
   $("end-for").textContent = store ? `Made for ${store}` : "";

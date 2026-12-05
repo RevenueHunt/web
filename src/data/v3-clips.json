@@ -1,93 +1,93 @@
 {
   "I-A": {
-    "src": "/v3/clips/I-A.3aa90683da.mp4",
-    "poster": "/v3/clips/I-A.3aa90683da.jpg",
-    "length": 6.401,
+    "src": "/v3/clips/I-A.1ea13dfe5f.mp4",
+    "poster": "/v3/clips/I-A.1ea13dfe5f.jpg",
+    "length": 8.011,
     "cues": [
       {
-        "start": 0.4,
-        "end": 2.875,
+        "start": 2,
+        "end": 4.475,
         "text": "Your quiz already helps shoppers choose."
       },
       {
-        "start": 3.375,
-        "end": 5.35,
+        "start": 4.975,
+        "end": 6.95,
         "text": "Now it can chat with them too."
       }
     ]
   },
   "I-B": {
-    "src": "/v3/clips/I-B.7c3218c657.mp4",
-    "poster": "/v3/clips/I-B.7c3218c657.jpg",
-    "length": 7.7,
+    "src": "/v3/clips/I-B.e33b13860d.mp4",
+    "poster": "/v3/clips/I-B.e33b13860d.jpg",
+    "length": 9.311,
     "cues": [
       {
-        "start": 0.3,
-        "end": 3.425,
+        "start": 1.9,
+        "end": 5.025,
         "text": "Four markets. Four copies of the same quiz."
       },
       {
-        "start": 3.925,
-        "end": 6.825,
+        "start": 5.525,
+        "end": 8.425,
         "text": "What if it was just one quiz for every market?"
       }
     ]
   },
   "I-C": {
-    "src": "/v3/clips/I-C.b40af8dd5c.mp4",
-    "poster": "/v3/clips/I-C.b40af8dd5c.jpg",
-    "length": 6.801,
+    "src": "/v3/clips/I-C.91269d1678.mp4",
+    "poster": "/v3/clips/I-C.91269d1678.jpg",
+    "length": 8.406,
     "cues": [
       {
-        "start": 0.4,
-        "end": 3.475,
+        "start": 2,
+        "end": 5.075,
         "text": "Hundreds of shoppers take your quiz every month."
       },
       {
-        "start": 3.475,
-        "end": 5.95,
+        "start": 5.075,
+        "end": 7.55,
         "text": "Make every change prove itself first."
       }
     ]
   },
   "I-D": {
-    "src": "/v3/clips/I-D.062bce9dc2.mp4",
-    "poster": "/v3/clips/I-D.062bce9dc2.jpg",
-    "length": 8.1,
+    "src": "/v3/clips/I-D.dd323b7e83.mp4",
+    "poster": "/v3/clips/I-D.dd323b7e83.jpg",
+    "length": 9.706,
     "cues": [
       {
-        "start": 0.4,
-        "end": 3.825,
+        "start": 2,
+        "end": 5.425,
         "text": "You wrote your own CSS to make the quiz look right."
       },
       {
-        "start": 4.325,
-        "end": 7.275,
+        "start": 5.925,
+        "end": 8.875,
         "text": "Now you can just ask Copilot for the look you want."
       }
     ]
   },
   "I-E": {
-    "src": "/v3/clips/I-E.1f21a124ab.mp4",
-    "poster": "/v3/clips/I-E.1f21a124ab.jpg",
-    "length": 6.223,
+    "src": "/v3/clips/I-E.e0e4696284.mp4",
+    "poster": "/v3/clips/I-E.e0e4696284.jpg",
+    "length": 7.848,
     "cues": [
       {
-        "start": 0.452,
-        "end": 3.002,
+        "start": 2.052,
+        "end": 4.602,
         "text": "Still deciding if a quiz is worth it?"
       },
       {
-        "start": 3.502,
-        "end": 5.377,
+        "start": 5.102,
+        "end": 6.977,
         "text": "Take a look at the new quiz."
       }
     ]
   },
   "M-A": {
-    "src": "/v3/clips/M-A.6824aa0895.mp4",
-    "poster": "/v3/clips/M-A.6824aa0895.jpg",
-    "length": 29.601,
+    "src": "/v3/clips/M-A.3a44d34648.mp4",
+    "poster": "/v3/clips/M-A.3a44d34648.jpg",
+    "length": 29.605,
     "cues": [
       {
         "start": 0.5,
@@ -132,9 +132,9 @@
     ]
   },
   "M-B": {
-    "src": "/v3/clips/M-B.c8c1f3769e.mp4",
-    "poster": "/v3/clips/M-B.c8c1f3769e.jpg",
-    "length": 24.9,
+    "src": "/v3/clips/M-B.1643377031.mp4",
+    "poster": "/v3/clips/M-B.1643377031.jpg",
+    "length": 24.915,
     "cues": [
       {
         "start": 0.5,
@@ -169,9 +169,9 @@
     ]
   },
   "M-C": {
-    "src": "/v3/clips/M-C.707b3ca0a8.mp4",
-    "poster": "/v3/clips/M-C.707b3ca0a8.jpg",
-    "length": 27.301,
+    "src": "/v3/clips/M-C.98bd7285e7.mp4",
+    "poster": "/v3/clips/M-C.98bd7285e7.jpg",
+    "length": 27.307,
     "cues": [
       {
         "start": 0.8,
@@ -216,9 +216,9 @@
     ]
   },
   "M-D": {
-    "src": "/v3/clips/M-D.75e3eebc85.mp4",
-    "poster": "/v3/clips/M-D.75e3eebc85.jpg",
-    "length": 24.6,
+    "src": "/v3/clips/M-D.edf2109150.mp4",
+    "poster": "/v3/clips/M-D.edf2109150.jpg",
+    "length": 24.613,
     "cues": [
       {
         "start": 1.814,
@@ -258,9 +258,9 @@
     ]
   },
   "M-E": {
-    "src": "/v3/clips/M-E.c27a6e7b30.mp4",
-    "poster": "/v3/clips/M-E.c27a6e7b30.jpg",
-    "length": 22.9,
+    "src": "/v3/clips/M-E.528befb23e.mp4",
+    "poster": "/v3/clips/M-E.528befb23e.jpg",
+    "length": 22.918,
     "cues": [
       {
         "start": 0.978,
@@ -295,9 +295,9 @@
     ]
   },
   "O-A": {
-    "src": "/v3/clips/O-A.c8e6c87b8c.mp4",
-    "poster": "/v3/clips/O-A.c8e6c87b8c.jpg",
-    "length": 15.6,
+    "src": "/v3/clips/O-A.81f36d3fb9.mp4",
+    "poster": "/v3/clips/O-A.81f36d3fb9.jpg",
+    "length": 17.717,
     "cues": [
       {
         "start": 0.4,
@@ -308,18 +308,13 @@
         "start": 4.275,
         "end": 8.225,
         "text": "The classic one stays untouched, and you can switch back any time."
-      },
-      {
-        "start": 8.725,
-        "end": 12.275,
-        "text": "If you ever get stuck, ask Copilot. We are there with it."
       }
     ]
   },
   "O-B": {
-    "src": "/v3/clips/O-B.438e5d1861.mp4",
-    "poster": "/v3/clips/O-B.438e5d1861.jpg",
-    "length": 16.201,
+    "src": "/v3/clips/O-B.30d4f5ed7d.mp4",
+    "poster": "/v3/clips/O-B.30d4f5ed7d.jpg",
+    "length": 18.32,
     "cues": [
       {
         "start": 0.4,
@@ -330,18 +325,13 @@
         "start": 4.275,
         "end": 8.225,
         "text": "The classic one stays untouched, and you can switch back any time."
-      },
-      {
-        "start": 8.725,
-        "end": 12.275,
-        "text": "If you ever get stuck, ask Copilot. We are there with it."
       }
     ]
   },
   "O-C": {
-    "src": "/v3/clips/O-C.0936915ecf.mp4",
-    "poster": "/v3/clips/O-C.0936915ecf.jpg",
-    "length": 15.2,
+    "src": "/v3/clips/O-C.17e17b0e0c.mp4",
+    "poster": "/v3/clips/O-C.17e17b0e0c.jpg",
+    "length": 17.322,
     "cues": [
       {
         "start": 0.4,
@@ -352,18 +342,13 @@
         "start": 4.275,
         "end": 8.225,
         "text": "The classic one stays untouched, and you can switch back any time."
-      },
-      {
-        "start": 8.725,
-        "end": 12.275,
-        "text": "If you ever get stuck, ask Copilot. We are there with it."
       }
     ]
   },
   "O-D": {
-    "src": "/v3/clips/O-D.76820ebc93.mp4",
-    "poster": "/v3/clips/O-D.76820ebc93.jpg",
-    "length": 15.3,
+    "src": "/v3/clips/O-D.aca36c7936.mp4",
+    "poster": "/v3/clips/O-D.aca36c7936.jpg",
+    "length": 17.415,
     "cues": [
       {
         "start": 0.4,
@@ -374,18 +359,13 @@
         "start": 4.275,
         "end": 8.225,
         "text": "The classic one stays untouched, and you can switch back any time."
-      },
-      {
-        "start": 8.725,
-        "end": 12.275,
-        "text": "If you ever get stuck, ask Copilot. We are there with it."
       }
     ]
   },
   "O-E": {
-    "src": "/v3/clips/O-E.d17922b444.mp4",
-    "poster": "/v3/clips/O-E.d17922b444.jpg",
-    "length": 15.1,
+    "src": "/v3/clips/O-E.2e19b22eaf.mp4",
+    "poster": "/v3/clips/O-E.2e19b22eaf.jpg",
+    "length": 17.206,
     "cues": [
       {
         "start": 0.4,
@@ -396,18 +376,13 @@
         "start": 4.275,
         "end": 8.225,
         "text": "The classic one stays untouched, and you can switch back any time."
-      },
-      {
-        "start": 8.725,
-        "end": 12.275,
-        "text": "If you ever get stuck, ask Copilot. We are there with it."
       }
     ]
   },
   "O-SWITCH": {
-    "src": "/v3/clips/O-SWITCH.d3b8d59d40.mp4",
-    "poster": "/v3/clips/O-SWITCH.d3b8d59d40.jpg",
-    "length": 13.101,
+    "src": "/v3/clips/O-SWITCH.ab28a8a7d8.mp4",
+    "poster": "/v3/clips/O-SWITCH.ab28a8a7d8.jpg",
+    "length": 15.209,
     "cues": [
       {
         "start": 0.4,
@@ -418,18 +393,13 @@
         "start": 4.275,
         "end": 8.225,
         "text": "The classic one stays untouched, and you can switch back any time."
-      },
-      {
-        "start": 8.725,
-        "end": 12.275,
-        "text": "If you ever get stuck, ask Copilot. We are there with it."
       }
     ]
   },
   "S-ANALYTICS": {
-    "src": "/v3/clips/S-ANALYTICS.4fd33ad059.mp4",
-    "poster": "/v3/clips/S-ANALYTICS.4fd33ad059.jpg",
-    "length": 9.5,
+    "src": "/v3/clips/S-ANALYTICS.7206dd1981.mp4",
+    "poster": "/v3/clips/S-ANALYTICS.7206dd1981.jpg",
+    "length": 9.52,
     "cues": [
       {
         "start": 0.8,
@@ -444,9 +414,9 @@
     ]
   },
   "S-ASSIST": {
-    "src": "/v3/clips/S-ASSIST.d03db7e2c2.mp4",
-    "poster": "/v3/clips/S-ASSIST.d03db7e2c2.jpg",
-    "length": 11.9,
+    "src": "/v3/clips/S-ASSIST.33d1bcbf16.mp4",
+    "poster": "/v3/clips/S-ASSIST.33d1bcbf16.jpg",
+    "length": 11.912,
     "cues": [
       {
         "start": 1.803,
@@ -461,9 +431,9 @@
     ]
   },
   "S-COPILOT": {
-    "src": "/v3/clips/S-COPILOT.c496ba29dd.mp4",
-    "poster": "/v3/clips/S-COPILOT.c496ba29dd.jpg",
-    "length": 9.4,
+    "src": "/v3/clips/S-COPILOT.8e7bc88854.mp4",
+    "poster": "/v3/clips/S-COPILOT.8e7bc88854.jpg",
+    "length": 9.404,
     "cues": [
       {
         "start": 1.839,
@@ -478,9 +448,9 @@
     ]
   },
   "S-LANG": {
-    "src": "/v3/clips/S-LANG.8b72624926.mp4",
-    "poster": "/v3/clips/S-LANG.8b72624926.jpg",
-    "length": 9.201,
+    "src": "/v3/clips/S-LANG.eb0adb1c5d.mp4",
+    "poster": "/v3/clips/S-LANG.eb0adb1c5d.jpg",
+    "length": 9.218,
     "cues": [
       {
         "start": 0.3,
@@ -495,9 +465,9 @@
     ]
   },
   "S-MARKETS": {
-    "src": "/v3/clips/S-MARKETS.870a2ae2e9.mp4",
-    "poster": "/v3/clips/S-MARKETS.870a2ae2e9.jpg",
-    "length": 7.4,
+    "src": "/v3/clips/S-MARKETS.22ba9716b3.mp4",
+    "poster": "/v3/clips/S-MARKETS.22ba9716b3.jpg",
+    "length": 7.407,
     "cues": [
       {
         "start": 0.4,
@@ -512,9 +482,9 @@
     ]
   },
   "S-QUIZCHAT": {
-    "src": "/v3/clips/S-QUIZCHAT.92775a29be.mp4",
-    "poster": "/v3/clips/S-QUIZCHAT.92775a29be.jpg",
-    "length": 9.3,
+    "src": "/v3/clips/S-QUIZCHAT.18a8d7767b.mp4",
+    "poster": "/v3/clips/S-QUIZCHAT.18a8d7767b.jpg",
+    "length": 9.311,
     "cues": [
       {
         "start": 0.3,
@@ -529,9 +499,9 @@
     ]
   },
   "S-ROLLOUTS": {
-    "src": "/v3/clips/S-ROLLOUTS.bd86b29108.mp4",
-    "poster": "/v3/clips/S-ROLLOUTS.bd86b29108.jpg",
-    "length": 8.801,
+    "src": "/v3/clips/S-ROLLOUTS.61978647af.mp4",
+    "poster": "/v3/clips/S-ROLLOUTS.61978647af.jpg",
+    "length": 8.8,
     "cues": [
       {
         "start": 0.4,
@@ -546,9 +516,9 @@
     ]
   },
   "S-SUPPORT": {
-    "src": "/v3/clips/S-SUPPORT.114157f576.mp4",
-    "poster": "/v3/clips/S-SUPPORT.114157f576.jpg",
-    "length": 10.2,
+    "src": "/v3/clips/S-SUPPORT.b288f96de6.mp4",
+    "poster": "/v3/clips/S-SUPPORT.b288f96de6.jpg",
+    "length": 10.217,
     "cues": [
       {
         "start": 1.655,

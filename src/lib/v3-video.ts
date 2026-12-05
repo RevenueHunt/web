@@ -1,6 +1,6 @@
 // The V3 promo page (/v3/): which clips a link plays, the text beside each, and the store name rule.
 // Clip ids and groups follow the meta repo's docs/marketing/v3-videos/script.md; the clip files, lengths and
-// captions are in src/data/v3-clips.json (scripts/video/publish-web.mjs writes it).
+// captions are in src/data/v3-clips.json (scripts/import-v3-clips.mjs writes it).
 //
 //   /v3/?store=Solace%20Skin&v=I-D,M-D,M-B,S-ASSIST,O    the clips in order (the CRM composes them per store)
 //   /v3/?store=Solace%20Skin&group=B                     a video of the script's Videos table (default A)

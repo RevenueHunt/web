@@ -264,6 +264,7 @@ export function startPlayer(root, { segs, store, title, cta, track: send }) {
   $("poster").src = segs[0].poster;
   // The intro clip's poster is its own title card: the store line is off from the start, without fading out.
   if (segs[0].id.startsWith("I-")) {
+    root.dataset.card = ""; // the Play button sits under the card's headline
     intro.style.transition = "none";
     intro.classList.remove("is-on");
     void intro.offsetWidth;

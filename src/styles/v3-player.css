@@ -124,6 +124,7 @@
   box-shadow: 0 10px 30px -8px rgb(0 0 0 / 0.5);
   transition: transform 160ms var(--ease), opacity 240ms var(--ease);
 }
+.v3-player[data-card] .big-play { top: 82%; }
 .v3-player .big-play svg { width: 1.3em; height: 1.3em; fill: currentColor; }
 .v3-player .big-play:hover { transform: scale(1.04); }
 .v3-player .big-play:disabled { opacity: 0.7; cursor: progress; transform: none; }

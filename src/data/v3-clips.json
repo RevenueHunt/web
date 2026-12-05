@@ -85,8 +85,8 @@
     ]
   },
   "M-A": {
-    "src": "/v3/clips/M-A.3a44d34648.mp4",
-    "poster": "/v3/clips/M-A.3a44d34648.jpg",
+    "src": "/v3/clips/M-A.26206ab6fc.mp4",
+    "poster": "/v3/clips/M-A.26206ab6fc.jpg",
     "length": 29.605,
     "cues": [
       {
@@ -132,8 +132,8 @@
     ]
   },
   "M-B": {
-    "src": "/v3/clips/M-B.1643377031.mp4",
-    "poster": "/v3/clips/M-B.1643377031.jpg",
+    "src": "/v3/clips/M-B.f1681d49b2.mp4",
+    "poster": "/v3/clips/M-B.f1681d49b2.jpg",
     "length": 24.915,
     "cues": [
       {
@@ -169,8 +169,8 @@
     ]
   },
   "M-C": {
-    "src": "/v3/clips/M-C.98bd7285e7.mp4",
-    "poster": "/v3/clips/M-C.98bd7285e7.jpg",
+    "src": "/v3/clips/M-C.5be2807c63.mp4",
+    "poster": "/v3/clips/M-C.5be2807c63.jpg",
     "length": 27.307,
     "cues": [
       {
@@ -216,8 +216,8 @@
     ]
   },
   "M-D": {
-    "src": "/v3/clips/M-D.edf2109150.mp4",
-    "poster": "/v3/clips/M-D.edf2109150.jpg",
+    "src": "/v3/clips/M-D.e0a8ad4f0c.mp4",
+    "poster": "/v3/clips/M-D.e0a8ad4f0c.jpg",
     "length": 24.613,
     "cues": [
       {
@@ -258,8 +258,8 @@
     ]
   },
   "M-E": {
-    "src": "/v3/clips/M-E.528befb23e.mp4",
-    "poster": "/v3/clips/M-E.528befb23e.jpg",
+    "src": "/v3/clips/M-E.5a0a3ab79a.mp4",
+    "poster": "/v3/clips/M-E.5a0a3ab79a.jpg",
     "length": 22.918,
     "cues": [
       {
@@ -295,8 +295,8 @@
     ]
   },
   "O-A": {
-    "src": "/v3/clips/O-A.81f36d3fb9.mp4",
-    "poster": "/v3/clips/O-A.81f36d3fb9.jpg",
+    "src": "/v3/clips/O-A.d0210a3edf.mp4",
+    "poster": "/v3/clips/O-A.d0210a3edf.jpg",
     "length": 17.717,
     "cues": [
       {
@@ -312,8 +312,8 @@
     ]
   },
   "O-B": {
-    "src": "/v3/clips/O-B.30d4f5ed7d.mp4",
-    "poster": "/v3/clips/O-B.30d4f5ed7d.jpg",
+    "src": "/v3/clips/O-B.b978d02d9f.mp4",
+    "poster": "/v3/clips/O-B.b978d02d9f.jpg",
     "length": 18.32,
     "cues": [
       {
@@ -329,8 +329,8 @@
     ]
   },
   "O-C": {
-    "src": "/v3/clips/O-C.17e17b0e0c.mp4",
-    "poster": "/v3/clips/O-C.17e17b0e0c.jpg",
+    "src": "/v3/clips/O-C.8853cbc440.mp4",
+    "poster": "/v3/clips/O-C.8853cbc440.jpg",
     "length": 17.322,
     "cues": [
       {
@@ -346,8 +346,8 @@
     ]
   },
   "O-D": {
-    "src": "/v3/clips/O-D.aca36c7936.mp4",
-    "poster": "/v3/clips/O-D.aca36c7936.jpg",
+    "src": "/v3/clips/O-D.5c13787409.mp4",
+    "poster": "/v3/clips/O-D.5c13787409.jpg",
     "length": 17.415,
     "cues": [
       {
@@ -363,8 +363,8 @@
     ]
   },
   "O-E": {
-    "src": "/v3/clips/O-E.2e19b22eaf.mp4",
-    "poster": "/v3/clips/O-E.2e19b22eaf.jpg",
+    "src": "/v3/clips/O-E.b1499d3dd7.mp4",
+    "poster": "/v3/clips/O-E.b1499d3dd7.jpg",
     "length": 17.206,
     "cues": [
       {
@@ -380,8 +380,8 @@
     ]
   },
   "O-SWITCH": {
-    "src": "/v3/clips/O-SWITCH.ab28a8a7d8.mp4",
-    "poster": "/v3/clips/O-SWITCH.ab28a8a7d8.jpg",
+    "src": "/v3/clips/O-SWITCH.d0edf12522.mp4",
+    "poster": "/v3/clips/O-SWITCH.d0edf12522.jpg",
     "length": 15.209,
     "cues": [
       {
@@ -397,8 +397,8 @@
     ]
   },
   "S-ANALYTICS": {
-    "src": "/v3/clips/S-ANALYTICS.7206dd1981.mp4",
-    "poster": "/v3/clips/S-ANALYTICS.7206dd1981.jpg",
+    "src": "/v3/clips/S-ANALYTICS.701f598cad.mp4",
+    "poster": "/v3/clips/S-ANALYTICS.701f598cad.jpg",
     "length": 9.52,
     "cues": [
       {
@@ -414,8 +414,8 @@
     ]
   },
   "S-ASSIST": {
-    "src": "/v3/clips/S-ASSIST.33d1bcbf16.mp4",
-    "poster": "/v3/clips/S-ASSIST.33d1bcbf16.jpg",
+    "src": "/v3/clips/S-ASSIST.2e526c0151.mp4",
+    "poster": "/v3/clips/S-ASSIST.2e526c0151.jpg",
     "length": 11.912,
     "cues": [
       {
@@ -431,8 +431,8 @@
     ]
   },
   "S-COPILOT": {
-    "src": "/v3/clips/S-COPILOT.8e7bc88854.mp4",
-    "poster": "/v3/clips/S-COPILOT.8e7bc88854.jpg",
+    "src": "/v3/clips/S-COPILOT.e2f7ecdc21.mp4",
+    "poster": "/v3/clips/S-COPILOT.e2f7ecdc21.jpg",
     "length": 9.404,
     "cues": [
       {
@@ -448,8 +448,8 @@
     ]
   },
   "S-LANG": {
-    "src": "/v3/clips/S-LANG.eb0adb1c5d.mp4",
-    "poster": "/v3/clips/S-LANG.eb0adb1c5d.jpg",
+    "src": "/v3/clips/S-LANG.d437fc3a36.mp4",
+    "poster": "/v3/clips/S-LANG.d437fc3a36.jpg",
     "length": 9.218,
     "cues": [
       {
@@ -465,8 +465,8 @@
     ]
   },
   "S-MARKETS": {
-    "src": "/v3/clips/S-MARKETS.22ba9716b3.mp4",
-    "poster": "/v3/clips/S-MARKETS.22ba9716b3.jpg",
+    "src": "/v3/clips/S-MARKETS.a6cab34617.mp4",
+    "poster": "/v3/clips/S-MARKETS.a6cab34617.jpg",
     "length": 7.407,
     "cues": [
       {
@@ -482,8 +482,8 @@
     ]
   },
   "S-QUIZCHAT": {
-    "src": "/v3/clips/S-QUIZCHAT.18a8d7767b.mp4",
-    "poster": "/v3/clips/S-QUIZCHAT.18a8d7767b.jpg",
+    "src": "/v3/clips/S-QUIZCHAT.4d432d61f1.mp4",
+    "poster": "/v3/clips/S-QUIZCHAT.4d432d61f1.jpg",
     "length": 9.311,
     "cues": [
       {
@@ -499,8 +499,8 @@
     ]
   },
   "S-ROLLOUTS": {
-    "src": "/v3/clips/S-ROLLOUTS.61978647af.mp4",
-    "poster": "/v3/clips/S-ROLLOUTS.61978647af.jpg",
+    "src": "/v3/clips/S-ROLLOUTS.95d40f51d3.mp4",
+    "poster": "/v3/clips/S-ROLLOUTS.95d40f51d3.jpg",
     "length": 8.8,
     "cues": [
       {
@@ -516,8 +516,8 @@
     ]
   },
   "S-SUPPORT": {
-    "src": "/v3/clips/S-SUPPORT.b288f96de6.mp4",
-    "poster": "/v3/clips/S-SUPPORT.b288f96de6.jpg",
+    "src": "/v3/clips/S-SUPPORT.f114652408.mp4",
+    "poster": "/v3/clips/S-SUPPORT.f114652408.jpg",
     "length": 10.217,
     "cues": [
       {

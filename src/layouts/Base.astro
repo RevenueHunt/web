@@ -134,17 +134,42 @@ const isProd = import.meta.env.PROD && SITE.site_url === "https://revenuehunt.co
     {/* Runs before the attribution cookie and GTM, so both see what this script leaves of the URL. */}
     <slot name="before-analytics" />
     <!-- Marketing attribution: capture utm / ad-click-ids / referrer (+ GA4 client_id)
-         into the `revenuehunt_attribution` cookie that the Shopify app (frontend_v2
-         attribution.server.ts) reads on first dashboard load and writes to the shop.
-         Ported from the legacy site's attribution.js, dropped in the WP→Astro move —
-         which is why installs had been defaulting to source=shopify. Two upgrades vs.
-         the original: SameSite=None (so it can survive the embedded-admin iframe that
-         Lax can't), and it carries the raw gclid + GA4 client_id for downstream
-         GA4/Google Ads reporting. First-touch: never overwrites an existing cookie. -->
+         into the `revenuehunt_attribution` cookie that the Shopify app reads at install
+         (the monolith's OAuth callback on admin.revenuehunt.com, and frontend_v2
+         attribution.server.ts as a fallback) and writes to the shop. The CRM's
+         Install Source report turns it into a channel per install.
+         Ported from the legacy site's attribution.js, dropped in the WP→Astro move.
+         SameSite=None (so it can survive the embedded-admin iframe that Lax can't),
+         and it carries the raw click ids + GA4 client_id for downstream reporting.
+         Shape (top-level fields stay the FIRST touch, so older readers keep working):
+           source, medium, campaign, term, content, referrer, landing, timestamp,
+           [gclid|wbraid|gbraid|fbclid|msclkid], [client_id]   ← first touch
+           visits     number of browser sessions on the site (returning visitor > 1)
+           last_seen  ISO time of the latest visit
+           last       the latest touch that had a source of its own (utm, ad click
+                      id or an outside referrer), same fields as the first touch.
+                      Direct and internal visits don't replace it, so it reads as
+                      "last non-direct click": a paid `last` after an earlier first
+                      touch is a retargeting visit. -->
     <script is:inline>
       (function () {
         try {
-          if (document.cookie.indexOf("revenuehunt_attribution=") !== -1) return;
+          var COOKIE = "revenuehunt_attribution";
+          // A browser-session cookie (no Max-Age) marks "this visit already counted",
+          // so `visits` goes up once per session rather than once per page view.
+          var SESSION_COOKIE = "revenuehunt_attribution_session";
+          var readCookie = function (name) {
+            var m = document.cookie.match(new RegExp("(?:^|;\\s*)" + name + "=([^;]*)"));
+            return m ? m[1] : null;
+          };
+          var existing = null;
+          var raw = readCookie(COOKIE);
+          if (raw) {
+            try { existing = JSON.parse(decodeURIComponent(raw)); } catch (e) { existing = null; }
+            // An unreadable cookie is left alone rather than replaced: first touch wins.
+            if (!existing || typeof existing !== "object") return;
+          }
+
           var qs = new URLSearchParams(window.location.search);
           var g = function (k) { return qs.get(k) || ""; };
           var gclid = g("gclid"), wbraid = g("wbraid"), gbraid = g("gbraid"),
@@ -153,6 +178,9 @@ const isProd = import.meta.env.PROD && SITE.site_url === "https://revenuehunt.co
           var hasAd = gclid || gbraid || wbraid || fbclid || msclkid || g("dclid") || g("twclid");
           var referrer = document.referrer || "", refHost = "";
           try { refHost = referrer ? new URL(referrer).hostname : ""; } catch (e) {}
+          // Clicks between our own pages carry our own host as referrer: not a source.
+          var internalRef = refHost === "revenuehunt.com" || refHost.endsWith(".revenuehunt.com") ||
+            refHost === window.location.hostname;
           var engine = function (h) {
             h = h || "";
             if (h.indexOf("google.") !== -1) return "google";
@@ -173,35 +201,61 @@ const isProd = import.meta.env.PROD && SITE.site_url === "https://revenuehunt.co
             else if (fbclid) { source = "facebook"; medium = "paid_social"; }
             else { source = "paid"; medium = "cpc"; }
             if (!campaign) campaign = "(not set)";
-          } else if (referrer) {
+          } else if (referrer && !internalRef) {
             var se = engine(refHost);
             if (se) { source = se; medium = "organic"; }
             else { source = refHost || "referral"; medium = "referral"; }
           } else { source = "direct"; medium = "direct"; }
-          var clientId = "", m = document.cookie.match(/(?:^|;\s*)_ga=GA\d\.\d\.(\d+\.\d+)/);
-          if (m) clientId = m[1];
-          var data = {
+          // Merchants hop between our site and Shopify (the App Store listing, their admin)
+          // while installing; coming back from Shopify is not a new source.
+          var shopifyRef = refHost === "shopify.com" || refHost.endsWith(".shopify.com");
+          // Does this page view bring a source of its own? Only those update `last`.
+          var hasOwnSource = !!(hasUtm || hasAd || (referrer && !internalRef && !shopifyRef));
+
+          var now = new Date().toISOString();
+          // This visit's touch, in the same shape as the first touch.
+          var touch = {
             source: source || "(not set)",
             medium: medium || "(not set)",
             campaign: campaign || "(not set)",
             term: term || "", content: content || "",
             referrer: referrer,
             landing: window.location.pathname + window.location.search,
-            timestamp: new Date().toISOString()
+            timestamp: now
           };
-          if (gclid) data.gclid = gclid;
-          if (wbraid) data.wbraid = wbraid;
-          if (gbraid) data.gbraid = gbraid;
-          if (fbclid) data.fbclid = fbclid;
-          if (msclkid) data.msclkid = msclkid;
-          if (clientId) data.client_id = clientId;
+          if (gclid) touch.gclid = gclid;
+          if (wbraid) touch.wbraid = wbraid;
+          if (gbraid) touch.gbraid = gbraid;
+          if (fbclid) touch.fbclid = fbclid;
+          if (msclkid) touch.msclkid = msclkid;
+
+          var newSession = !readCookie(SESSION_COOKIE);
+          var data;
+          if (!existing) {
+            // First visit ever: this touch is the first touch.
+            data = touch;
+            data.visits = 1;
+            data.last_seen = now;
+          } else {
+            // Returning: keep the first touch as is, count the visit, refresh `last`.
+            data = existing;
+            if (newSession) data.visits = (Number(data.visits) || 1) + 1;
+            data.last_seen = now;
+            if (hasOwnSource) data.last = touch;
+            // Nothing new to record on a plain page view within the same visit.
+            else if (!newSession) return;
+          }
+          // GA4 client_id: keep it current (GTM may set _ga after the first page).
+          var m = document.cookie.match(/(?:^|;\s*)_ga=GA\d\.\d\.(\d+\.\d+)/);
+          if (m) data.client_id = m[1];
+
           var host = window.location.hostname || "";
           var domainAttr = (host === "revenuehunt.com" || host.endsWith(".revenuehunt.com")) ? "; Domain=.revenuehunt.com" : "";
           var secure = window.location.protocol === "https:";
-          var c = "revenuehunt_attribution=" + encodeURIComponent(JSON.stringify(data)) +
-            "; Path=/; Max-Age=15552000" + domainAttr +
-            (secure ? "; SameSite=None; Secure" : "; SameSite=Lax");
-          document.cookie = c;
+          var attrs = "; Path=/" + domainAttr + (secure ? "; SameSite=None; Secure" : "; SameSite=Lax");
+          // 180 days, renewed on every visit, so a regular reader keeps their first touch.
+          document.cookie = COOKIE + "=" + encodeURIComponent(JSON.stringify(data)) + "; Max-Age=15552000" + attrs;
+          document.cookie = SESSION_COOKIE + "=1" + attrs;
         } catch (e) {}
       })();
     </script>

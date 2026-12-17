@@ -3,22 +3,19 @@
 // by the link the CRM sends (src/lib/v3-video.ts). Shopify merchants only for now. Kept out of search and the
 // sitemap: it is reached from our emails.
 import Base from "../../layouts/Base.astro";
-import { CTA_URL, GROUPS, SECTIONS } from "../../lib/v3-video";
+import { CTA_URL, QUIZ_NOTE, SECTIONS } from "../../lib/v3-video";
 import "../../styles/v3-player.css";
 
 const all = Object.entries(SECTIONS);
 const intros = all.filter(([, s]) => s.kind === "intro");
 // The text beside the video: one block per main or short section, shown and ordered like the clips.
 const blocks = all.filter(([, s]) => s.kind === "main" || s.kind === "short");
-const outro = SECTIONS["O-SWITCH"];
-// Without JavaScript, or before it runs, the page shows group A, in its order.
-const shown = new Set(GROUPS.A);
-blocks.sort(([a], [b]) => (GROUPS.A.indexOf(a) + 1 || 99) - (GROUPS.A.indexOf(b) + 1 || 99));
+const switchHeading = "Switch when you're ready";
 const btn = "inline-flex items-center justify-center rounded-md px-6 py-3 text-base font-semibold transition";
 ---
 
 <Base
-  title="The new admin, made for you - RevenueHunt"
+  title="Explore the new RevenueHunt admin"
   description="A short video of the new RevenueHunt admin: quizzes, the shopping assistant and Copilot."
   noindex={true}
   chat={false}
@@ -40,19 +37,20 @@ const btn = "inline-flex items-center justify-center rounded-md px-6 py-3 text-b
         <p class="text-sm font-semibold uppercase tracking-wider text-[#a3abff]">
           <span data-store-line hidden>Made for <span data-store-name></span> · </span>The new admin
         </p>
-        <div data-intro="default" hidden>
-          <h1 class="mt-3 max-w-3xl text-4xl font-bold tracking-tight sm:text-5xl">Your new admin is ready</h1>
-          <p class="mt-4 max-w-2xl text-lg text-slate-300">Quizzes, a shopping assistant and the Copilot you know, in one place.</p>
+        <div data-intro="default">
+          <h1 class="mt-3 max-w-3xl text-4xl font-bold tracking-tight sm:text-5xl">Explore the new RevenueHunt admin</h1>
+          <p class="mt-4 max-w-2xl text-lg text-slate-300">See what’s new for quizzes, the shopping assistant and Copilot.</p>
         </div>
         {intros.map(([id, s]) => (
-          <div data-intro={id} hidden={id !== "I-A"}>
+          <div data-intro={id} hidden>
             <h1 class="mt-3 max-w-3xl text-4xl font-bold tracking-tight sm:text-5xl">{s.text}</h1>
             <p class="mt-4 max-w-2xl text-lg text-slate-300">{s.sub}</p>
           </div>
         ))}
+        <p data-player-fallback class="mt-4 text-slate-300">The video preview needs JavaScript.</p>
       </div>
 
-      <div class="v3-player mt-10" data-state="loading">
+      <div class="v3-player mt-10" data-state="loading" hidden>
         <div class="stage" data-p="stage">
           <img class="layer" data-p="poster" alt="" />
           <video class="layer" playsinline preload="auto"></video>
@@ -68,8 +66,8 @@ const btn = "inline-flex items-center justify-center rounded-md px-6 py-3 text-b
           </button>
           <section class="end" data-p="end">
             <p class="end-for" data-p="end-for"></p>
-            <p class="end-title">Your new admin is ready</p>
-            <p class="end-sub">If you ever get stuck, ask Copilot. We are there with it.</p>
+            <p class="end-title">{switchHeading}</p>
+            <p class="end-sub">If available, switch in App settings → General.</p>
             <div class="end-actions">
               <a class="cta" data-p="cta" href={CTA_URL} target="_blank" rel="noopener">Open RevenueHunt in Shopify</a>
               <button class="ghost" data-p="replay" type="button">Watch again</button>
@@ -104,14 +102,14 @@ const btn = "inline-flex items-center justify-center rounded-md px-6 py-3 text-b
     </div>
   </section>
 
-  <section class="bg-white">
+  <section class="bg-white" data-features hidden>
     <div class="mx-auto max-w-5xl px-6 py-16 sm:py-20">
       <h2 class="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
         What's new for <span data-store-name>your store</span>
       </h2>
       <div class="mt-10 grid gap-6" data-list>
         {blocks.map(([id, s]) => s.kind === "main" ? (
-          <article data-clip={id} hidden={!shown.has(id)} class="rounded-2xl border border-slate-200 bg-white p-8 shadow-sm">
+          <article data-clip={id} hidden class="rounded-2xl border border-slate-200 bg-white p-8 shadow-sm">
             <h3 class="text-2xl font-bold tracking-tight text-slate-900">{s.chapter}</h3>
             <p class="mt-3 text-lg text-slate-700">{s.text}</p>
             <ul class="mt-6 space-y-3 text-slate-700">
@@ -124,7 +122,7 @@ const btn = "inline-flex items-center justify-center rounded-md px-6 py-3 text-b
             </ul>
           </article>
         ) : (
-          <article data-clip={id} hidden={!shown.has(id)} class="rounded-xl bg-slate-50 px-8 py-6">
+          <article data-clip={id} hidden class="rounded-xl bg-slate-50 px-8 py-6">
             <h3 class="font-semibold text-slate-900">{s.chapter}</h3>
             <p class="mt-2 text-slate-700">{s.text}</p>
           </article>
@@ -135,14 +133,14 @@ const btn = "inline-flex items-center justify-center rounded-md px-6 py-3 text-b
 
   <section class="bg-[#16161D]">
     <div class="mx-auto max-w-3xl px-6 py-20 text-center">
-      <h2 class="text-3xl font-bold tracking-tight text-white sm:text-4xl">Switch when you're ready</h2>
-      <p data-outro class="mt-5 text-lg text-slate-300">{outro.text}</p>
+      <h2 class="text-3xl font-bold tracking-tight text-white sm:text-4xl">{switchHeading}</h2>
+      <p class="mt-5 text-lg text-slate-300">{QUIZ_NOTE}</p>
+      <p class="mt-4 text-lg text-slate-300">To switch, open RevenueHunt in Shopify and go to <strong>App settings → General</strong>. Switch only if the option is available and you’re ready.</p>
       <div class="mt-10 flex justify-center">
         <a data-cta href={CTA_URL} target="_blank" rel="noopener" class:list={[btn, "bg-white text-[#16161D] hover:bg-slate-100"]}>
           Open RevenueHunt in Shopify
         </a>
       </div>
-      <p class="mt-6 text-sm text-slate-400">If you ever get stuck, ask Copilot. We are there with it.</p>
     </div>
   </section>
 </Base>
@@ -169,21 +167,27 @@ const btn = "inline-flex items-center justify-center rounded-md px-6 py-3 text-b
     document.querySelector<HTMLElement>("[data-store-line]")!.hidden = false;
   }
   // The text of the clips this link plays, in the video's order.
-  for (const el of document.querySelectorAll<HTMLElement>("[data-clip]")) el.hidden = !ids.includes(el.dataset.clip!);
-  document.querySelector<HTMLElement>("[data-outro]")!.hidden = !ids.some((id) => kind(id) === "outro");
+  const features = document.querySelector<HTMLElement>("[data-features]")!;
   const list = document.querySelector<HTMLElement>("[data-list]")!;
   for (const id of ids) {
-    const el = list.querySelector(`[data-clip="${id}"]`);
-    if (el) list.append(el);
+    const el = list.querySelector<HTMLElement>(`[data-clip="${id}"]`);
+    if (el) {
+      el.hidden = false;
+      list.append(el);
+      features.hidden = false;
+    }
   }
   document.querySelector("[data-cta]")!.addEventListener("click", () => track("cta_click", { video: ids.join(","), where: "page" }));
 
   const main = ids.find((id) => kind(id) === "main");
-  startPlayer(document.querySelector<HTMLElement>(".v3-player")!, {
+  const player = document.querySelector<HTMLElement>(".v3-player")!;
+  startPlayer(player, {
     segs: ids.map((id) => ({ id, chapter: SECTIONS[id].chapter, ...(clips as Record<string, object>)[id] })),
     store,
     title: main ? SECTIONS[main].chapter : "Your new admin",
     cta: CTA_URL,
     track,
   });
+  player.hidden = false;
+  document.querySelector<HTMLElement>("[data-player-fallback]")!.hidden = true;
 </script>

@@ -15,6 +15,8 @@ export async function serveClip(request, env) {
   const body = await asset.arrayBuffer();
   const size = body.byteLength;
   const headers = new Headers(asset.headers);
+  // The Shopify admin plays these public clips anonymously, without sending site cookies.
+  headers.set("access-control-allow-origin", "*");
   headers.set("accept-ranges", "bytes");
   headers.set("cache-control", CLIP_CACHE);
   headers.set("x-content-type-options", "nosniff");

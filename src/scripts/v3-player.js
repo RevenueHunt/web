@@ -175,9 +175,10 @@ export function startPlayer(root, { segs, store, title, cta, track: send }) {
     const t = now();
     const s = segs[cur];
     for (const seg of segs) seg.el.firstChild.style.transform = `scaleX(${clamp((t - seg.start) / seg.length, 0, 1)})`;
-    $("time").textContent = `${fmt(ended ? displayTotal : t)} / ${fmt(displayTotal)}`;
+    const displayTime = fmt(ended ? displayTotal : t);
+    $("time").textContent = `${displayTime} / ${fmt(displayTotal)}`;
     bar.setAttribute("aria-valuenow", Math.round(t));
-    bar.setAttribute("aria-valuetext", `${fmt(t)}, ${s.chapter}`);
+    bar.setAttribute("aria-valuetext", `${displayTime}, ${s.chapter}`);
 
     const cue = cc && started && !ended ? s.cues.find((c) => local() >= c.start && local() < c.end) : null;
     if ((cue?.text || "") !== captions.textContent) captions.textContent = cue?.text || "";

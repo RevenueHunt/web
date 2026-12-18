@@ -51,7 +51,14 @@ export function parseRange(header, size) {
 
 export default {
   async fetch(request, env) {
-    if (new URL(request.url).pathname.startsWith("/v3/clips/")) return serveClip(request, env);
+    const url = new URL(request.url);
+    if (url.pathname.startsWith("/v3/clips/")) return serveClip(request, env);
+    // OpenAI's verifier wants the file at its exact .html address; static assets would 307 it to the
+    // extensionless path, so serve that path's content here.
+    if (url.pathname.startsWith("/openai-business-profile-")) {
+      url.pathname = url.pathname.replace(/\.html$/, "");
+      return env.ASSETS.fetch(new Request(url, request));
+    }
     return env.ASSETS.fetch(request);
   },
 };

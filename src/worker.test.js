@@ -26,6 +26,16 @@ describe("V3 clips answer Range requests (Safari plays only from 206)", () => {
     expect([...new Uint8Array(await res.arrayBuffer())]).toEqual([0, 1]);
   });
 
+  test("only public clips allow anonymous cross-origin playback, including range requests", async () => {
+    for (const range of [null, "bytes=0-1"]) {
+      const res = await get(range);
+      expect(res.headers.get("access-control-allow-origin")).toBe("*");
+      expect(res.headers.has("access-control-allow-credentials")).toBe(false);
+    }
+    const other = await get(null, "GET", "https://revenuehunt.com/other/M-A.abc.mp4");
+    expect(other.headers.has("access-control-allow-origin")).toBe(false);
+  });
+
   test("open-ended, suffix and past-the-end ranges", async () => {
     expect((await get("bytes=90-")).headers.get("content-range")).toBe("bytes 90-99/100");
     expect((await get("bytes=-10")).headers.get("content-range")).toBe("bytes 90-99/100");

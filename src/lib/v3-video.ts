@@ -3,7 +3,7 @@
 // captions are in src/data/v3-clips.json (scripts/import-v3-clips.mjs writes it).
 //
 //   /v3/?store=Solace%20Skin&v=I-D,M-D,M-B,S-ASSIST,O    the clips in order (the CRM composes them per store)
-//   /v3/?store=Solace%20Skin&group=B                     a video of the script's Videos table (default A)
+//   /v3/?store=Solace%20Skin&group=B                     a video of the script's Videos table
 //
 // `O` is the outro of the video's first main section (M-B → O-B), each ending on its own question to Copilot; O-E
 // (the free group's) without a main section. O-SWITCH, the outro without a question, still plays when a link names it.
@@ -24,7 +24,7 @@ export interface Section {
   points?: string[];
 }
 
-const OUTRO = "Copilot rebuilds your classic quiz as a new quiz. The classic one stays untouched, and you can switch back any time.";
+export const QUIZ_NOTE = "Your existing quizzes keep running while you explore. They aren’t migrated automatically.";
 
 export const SECTIONS: Record<string, Section> = {
   "I-A": { kind: "intro", chapter: "Intro", text: "Your quiz can now chat with your shoppers", sub: "Your quiz already helps shoppers choose. In the new admin, a shopping assistant runs it inside a chat on your store." },
@@ -68,12 +68,12 @@ export const SECTIONS: Record<string, Section> = {
   "S-COPILOT": { kind: "short", chapter: "Copilot", text: "The Copilot you know, without limits: ask for any change to your quiz, see it, keep it or undo it." },
   "S-MARKETS": { kind: "short", chapter: "Every market", text: "One quiz for every market and language. Translate it in place and edit it once." },
 
-  "O-SWITCH": { kind: "outro", chapter: "Switch to the new admin", text: OUTRO },
-  "O-A": { kind: "outro", chapter: "Switch to the new admin", text: OUTRO },
-  "O-B": { kind: "outro", chapter: "Switch to the new admin", text: OUTRO },
-  "O-C": { kind: "outro", chapter: "Switch to the new admin", text: OUTRO },
-  "O-D": { kind: "outro", chapter: "Switch to the new admin", text: OUTRO },
-  "O-E": { kind: "outro", chapter: "Switch to the new admin", text: OUTRO },
+  "O-SWITCH": { kind: "outro", chapter: "Switch to the new admin", text: QUIZ_NOTE },
+  "O-A": { kind: "outro", chapter: "Switch to the new admin", text: QUIZ_NOTE },
+  "O-B": { kind: "outro", chapter: "Switch to the new admin", text: QUIZ_NOTE },
+  "O-C": { kind: "outro", chapter: "Switch to the new admin", text: QUIZ_NOTE },
+  "O-D": { kind: "outro", chapter: "Switch to the new admin", text: QUIZ_NOTE },
+  "O-E": { kind: "outro", chapter: "Switch to the new admin", text: QUIZ_NOTE },
 };
 
 /** The script's Videos table. */
@@ -85,7 +85,7 @@ export const GROUPS: Record<string, string[]> = {
   E: ["I-E", "M-E", "S-ASSIST", "S-QUIZCHAT", "O-E"],
 };
 
-/** The clips a link asks for, in order: known ids only, each once; group A when none are left. */
+/** The clips a link asks for, in order: known ids only, each once; a short preview when none are left. */
 export function pickClips(params: URLSearchParams): string[] {
   const asked = params.get("v")
     ? params.get("v")!.split(",").map((id) => id.trim().toUpperCase())
@@ -93,7 +93,7 @@ export function pickClips(params: URLSearchParams): string[] {
   const main = asked.find((id) => SECTIONS[id]?.kind === "main");
   const outro = main && SECTIONS[`O-${main.slice(2)}`] ? `O-${main.slice(2)}` : "O-E";
   const ids = [...new Set(asked.map((id) => (id === "O" ? outro : id)))].filter((id) => SECTIONS[id]);
-  return ids.length ? ids : GROUPS.A;
+  return ids.length ? ids : ["I-A", "M-A"];
 }
 
 // Anyone can put any text in a link, and the name shows on our domain: only a short, plain store name shows

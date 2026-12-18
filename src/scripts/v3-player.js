@@ -18,6 +18,7 @@ export function startPlayer(root, { segs, store, title, cta, track: send }) {
   const video = segs.map((s) => s.id).join(",");
 
   let total = 0;
+  let displayTotal = 0;
   let cur = -1;
   let started = false;
   let playing = false;
@@ -48,8 +49,9 @@ export function startPlayer(root, { segs, store, title, cta, track: send }) {
       el.innerHTML = '<div class="fill"></div>';
       return (s.el = el);
     }));
-    bar.setAttribute("aria-valuemax", Math.round(total));
-    $("big-play-label").textContent = `Play · ${fmt(total)}`;
+    displayTotal = Math.round(total);
+    bar.setAttribute("aria-valuemax", displayTotal);
+    $("big-play-label").textContent = `Play · ${fmt(displayTotal)}`;
   }
 
   // Bring a video to the top with a short fade; the one under it goes once it is covered.
@@ -173,9 +175,10 @@ export function startPlayer(root, { segs, store, title, cta, track: send }) {
     const t = now();
     const s = segs[cur];
     for (const seg of segs) seg.el.firstChild.style.transform = `scaleX(${clamp((t - seg.start) / seg.length, 0, 1)})`;
-    $("time").textContent = `${fmt(t)} / ${fmt(total)}`;
+    const displayTime = fmt(ended ? displayTotal : t);
+    $("time").textContent = `${displayTime} / ${fmt(displayTotal)}`;
     bar.setAttribute("aria-valuenow", Math.round(t));
-    bar.setAttribute("aria-valuetext", `${fmt(t)}, ${s.chapter}`);
+    bar.setAttribute("aria-valuetext", `${displayTime}, ${s.chapter}`);
 
     const cue = cc && started && !ended ? s.cues.find((c) => local() >= c.start && local() < c.end) : null;
     if ((cue?.text || "") !== captions.textContent) captions.textContent = cue?.text || "";

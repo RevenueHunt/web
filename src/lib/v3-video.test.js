@@ -16,10 +16,21 @@ describe("V3 promo links", () => {
     expect(pickClips(q("v=M-E,O-SWITCH"))).toEqual(["M-E", "O-SWITCH"]);
   });
 
-  test("group picks a video of the script; nothing usable falls back to group A", () => {
-    expect(pickClips(q("group=b"))).toEqual(GROUPS.B);
-    expect(pickClips(q(""))).toEqual(GROUPS.A);
-    expect(pickClips(q("v=<script>"))).toEqual(GROUPS.A);
+  test("legacy groups still play their full videos; bare or unusable links play a short preview", () => {
+    expect(pickClips(q("group=A"))).toEqual(["I-A", "M-A", "S-SUPPORT", "S-ANALYTICS", "O-A"]);
+    expect(pickClips(q("group=b"))).toEqual(["I-B", "M-B", "S-LANG", "O-B"]);
+    expect(pickClips(q(""))).toEqual(["I-A", "M-A"]);
+    expect(pickClips(q("v=<script>"))).toEqual(["I-A", "M-A"]);
+  });
+
+  test.each([
+    ["I-B,M-B", 34],
+    ["I-A,M-A", 38],
+  ])("invitation %s uses only the matched captioned clips (%is)", (v, seconds) => {
+    const ids = pickClips(q(`v=${v}`));
+    expect(ids).toEqual(v.split(","));
+    expect(Math.round(ids.reduce((sum, id) => sum + clips[id].length, 0))).toBe(seconds);
+    for (const id of ids) expect(clips[id].cues.length).toBeGreaterThan(0);
   });
 
   test("every section has a published clip, and every group plays only known sections", () => {

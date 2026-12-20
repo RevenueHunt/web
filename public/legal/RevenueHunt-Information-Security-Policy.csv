@@ -11,7 +11,6 @@ What to include in your report:
 • A clear description of the issue and where it occurs (URL, endpoint, app surface)
 • Reproduction steps and any proof-of-concept code or screenshots
 • The potential impact you believe it could have
-• Your name or handle if you would like to be credited
 
 We also publish a machine-readable contact at /.well-known/security.txt (/.well-known/security.txt) per RFC 9116 (https://www.rfc-editor.org/rfc/rfc9116).
 
@@ -31,7 +30,7 @@ We will not pursue or support legal action against researchers who:
 What is in scope,"• revenuehunt.com and its subdomains, excluding third-party services
 • The RevenueHunt admin app at admin.revenuehunt.com
 • The Product Recommendation Quiz Shopify app and its storefront extensions
-• The WooCommerce, BigCommerce, and Magento plugins published under our name
+• The WooCommerce and BigCommerce plugins published under our name
 • The RevenueHunt public APIs documented at docs.revenuehunt.com (https://docs.revenuehunt.com/)"
 What is out of scope,"• Third-party services we integrate with (Shopify, Klaviyo, HubSpot, Recharge, Omnisend, Google Analytics, Amazon AWS, Cloudflare)
 • Social engineering, phishing, or physical attacks against our team

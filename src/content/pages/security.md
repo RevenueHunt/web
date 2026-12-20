@@ -2,7 +2,7 @@
 title: "Security"
 description: "How RevenueHunt protects merchant and customer data, our security contact, and the vulnerability disclosure process."
 pubDate: 2026-05-19T00:00:00Z
-updatedDate: 2026-10-29T00:00:00Z
+updatedDate: 2026-12-20T00:00:00Z
 legacySlug: "security"
 legacyId: 99001
 legacyUrl: "https://revenuehunt.com/security/"
@@ -10,7 +10,7 @@ featuredImage: null
 draft: false
 ---
 
-Last updated: October 29, 2026.
+Last updated: December 20, 2026.
 
 Download for review: [DOCX](/legal/RevenueHunt-Information-Security-Policy.docx) · [CSV](/legal/RevenueHunt-Information-Security-Policy.csv).
 
@@ -31,7 +31,6 @@ If you believe you have found a security vulnerability in any RevenueHunt produc
 - A clear description of the issue and where it occurs (URL, endpoint, app surface)
 - Reproduction steps and any proof-of-concept code or screenshots
 - The potential impact you believe it could have
-- Your name or handle if you would like to be credited
 
 We also publish a machine-readable contact at [/.well-known/security.txt](/.well-known/security.txt) per [RFC 9116](https://www.rfc-editor.org/rfc/rfc9116).
 
@@ -56,7 +55,7 @@ We will not pursue or support legal action against researchers who:
 - `revenuehunt.com` and its subdomains, excluding third-party services
 - The RevenueHunt admin app at `admin.revenuehunt.com`
 - The Product Recommendation Quiz Shopify app and its storefront extensions
-- The WooCommerce, BigCommerce, and Magento plugins published under our name
+- The WooCommerce and BigCommerce plugins published under our name
 - The RevenueHunt public APIs documented at [docs.revenuehunt.com](https://docs.revenuehunt.com/)
 
 ## What is out of scope

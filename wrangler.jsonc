@@ -10,11 +10,12 @@
     // unmatched paths and the browser shows Cloudflare's generic error
     // page. "404-page" makes it serve dist/404.html with a 404 status.
     "not_found_handling": "404-page",
-    // Static assets ignore Range requests; Safari needs them for video. The V3 promo clips go through the
+    // Static assets ignore Range requests; Safari needs them for video. The V3 promo clips and the new admin's
+    // invitation videos (with their captions, which need CORS) go through the
     // Worker, which answers ranges (src/worker.js). Every other path stays a free static asset.
     // The OpenAI business profile verification file must answer 200 at its .html address; static assets
     // redirect /x.html to /x (src/worker.js).
-    "run_worker_first": ["/v3/clips/*", "/openai-business-profile-dcf8cb58103c3491dc7ec5658179d2b09e01db20e84caf82c62d356940d8e446.html"]
+    "run_worker_first": ["/v3/clips/*", "/v3/invites/*", "/openai-business-profile-dcf8cb58103c3491dc7ec5658179d2b09e01db20e84caf82c62d356940d8e446.html"]
   },
   "vars": {
     "PUBLIC_SITE_URL": "https://revenuehunt.com"

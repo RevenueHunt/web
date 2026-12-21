@@ -1,7 +1,7 @@
 // Static assets answer a Range request with the whole file (200), and Safari and iPhones play a <video> only
 // from a server that answers ranges with 206. So the paths listed in wrangler.jsonc run_worker_first (the V3
-// promo clips) come here; everything else is served as a static asset before this Worker runs.
-// Clip names carry a content hash, so they are cached for good.
+// promo clips, and the new admin's invitation videos with their captions) come here; everything else is served as a
+// static asset before this Worker runs. Their names carry a content hash, so they are cached for good.
 const CLIP_CACHE = "public, max-age=31536000, immutable";
 
 export async function serveClip(request, env) {
@@ -15,8 +15,9 @@ export async function serveClip(request, env) {
   const body = await asset.arrayBuffer();
   const size = body.byteLength;
   const headers = new Headers(asset.headers);
-  // The Shopify admin plays these public clips anonymously, without sending site cookies.
+  // The Shopify admin plays these public clips anonymously, without sending site cookies; a <track> needs CORS too.
   headers.set("access-control-allow-origin", "*");
+  if (new URL(request.url).pathname.endsWith(".vtt")) headers.set("content-type", "text/vtt; charset=utf-8");
   headers.set("accept-ranges", "bytes");
   headers.set("cache-control", CLIP_CACHE);
   headers.set("x-content-type-options", "nosniff");
@@ -54,7 +55,7 @@ export function parseRange(header, size) {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
-    if (url.pathname.startsWith("/v3/clips/")) return serveClip(request, env);
+    if (url.pathname.startsWith("/v3/clips/") || url.pathname.startsWith("/v3/invites/")) return serveClip(request, env);
     // OpenAI's verifier wants the file at its exact .html address; static assets would 307 it to the
     // extensionless path, so serve that path's content here.
     if (url.pathname.startsWith("/openai-business-profile-")) {

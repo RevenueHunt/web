@@ -7,6 +7,7 @@ const env = {
     async fetch(request) {
       if (request.headers.get("range")) throw new Error("the browser's Range must not reach the assets");
       const path = new URL(request.url).pathname;
+      if (path.endsWith("/assistant.abc.vtt")) return new Response("WEBVTT\n", { headers: { "content-type": "text/plain" } });
       if (!path.endsWith("/M-A.abc.mp4")) return new Response("not found", { status: 404 });
       return new Response(FILE, { headers: { "content-type": "video/mp4", etag: '"x"' } });
     },
@@ -61,5 +62,21 @@ describe("V3 clips answer Range requests (Safari plays only from 206)", () => {
     expect(await head.text()).toBe("");
     expect((await get(null, "POST")).status).toBe(405);
     expect((await get(null, "GET", "https://revenuehunt.com/v3/clips/nope.mp4")).status).toBe(404);
+  });
+});
+
+describe("the new admin's invitation videos", () => {
+  test("a video answers ranges with CORS, like the clips", async () => {
+    const res = await get("bytes=0-1", "GET", "https://revenuehunt.com/v3/invites/M-A.abc.mp4");
+    expect(res.status).toBe(206);
+    expect(res.headers.get("access-control-allow-origin")).toBe("*");
+  });
+
+  test("its captions are text/vtt with CORS, which a cross-origin <track> needs", async () => {
+    const res = await get(null, "GET", "https://revenuehunt.com/v3/invites/assistant.abc.vtt");
+    expect(res.status).toBe(200);
+    expect(res.headers.get("content-type")).toBe("text/vtt; charset=utf-8");
+    expect(res.headers.get("access-control-allow-origin")).toBe("*");
+    expect(await res.text()).toBe("WEBVTT\n");
   });
 });

@@ -128,6 +128,12 @@ outro of its first main section (`M-B` → `O-B`, else `O-E`): each ends on its 
 - **Range requests:** static assets answer a `Range` request with the whole file, and Safari/iPhone play video only
   from 206 responses. `run_worker_first: ["/v3/clips/*"]` sends the clips through `src/worker.js`, which answers
   ranges; check with `curl -s -o /dev/null -D - -H 'Range: bytes=0-1' https://revenuehunt.com/v3/clips/<file>`.
+- **New admin invitations:** `public/v3/invites/<invitation>.<hash>.{mp4,vtt}`, one video per invitation the V2/V3
+  admin shows (`frontend_v2` `app/features/admin-switch/invite-videos.ts`), its clips joined without re-encoding and
+  their captions shifted into one WebVTT file; an invitation opening on `title` starts with 4 s of white under the
+  admin's own title card. `node scripts/render-v3-invites.mjs` writes them from the clips above and prints the URLs;
+  it never removes older files, which released admin versions still load. They go through the Worker too, for ranges
+  and the CORS a `<track>` needs.
 - **Analytics:** `v3_video_play`, `v3_video_chapter`, `v3_video_complete`, `v3_video_cta_click` through the gtag stub
   (GTM), with the clip list, never the store name.
 
